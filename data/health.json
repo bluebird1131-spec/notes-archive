@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T00:13:06+09:00",
+ "at": "2026-11-29T04:28:01+09:00",
  "orgs": 231,
  "failed": [
   {
@@ -9,10 +9,6 @@
   {
    "org": "경상북도 울진군청",
    "error": "SSLError: HTTPSConnectionPool(host='eminwon.uljin.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/nti"
-  },
-  {
-   "org": "전라남도 광양시청",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='gwangyang.go.kr', port=443): Max retries exceeded with url: /saeol/gosi.es?mid"
   }
  ],
  "stale": [],
@@ -36,6 +32,10 @@
   {
    "org": "전북특별자치도 진안군청",
    "board": "새올 채용·일반공고"
+  },
+  {
+   "org": "전라남도 완도군청",
+   "board": "새올 고시공고"
   }
  ]
 }
