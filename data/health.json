@@ -1,7 +1,12 @@
 {
- "at": "2026-12-05T05:24:45+09:00",
+ "at": "2026-12-06T05:00:34+09:00",
  "orgs": 231,
- "failed": [],
+ "failed": [
+  {
+   "org": "경기도 안양시청",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.anyang.go.kr', port=443): Read timed out. (read timeout=60)"
+  }
+ ],
  "stale": [],
  "empty": [
   {
@@ -31,10 +36,6 @@
   {
    "org": "전북특별자치도 진안군청",
    "board": "새올 채용·일반공고"
-  },
-  {
-   "org": "전라남도 완도군청",
-   "board": "새올 고시공고"
   }
  ]
 }
