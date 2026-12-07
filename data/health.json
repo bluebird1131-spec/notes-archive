@@ -1,7 +1,12 @@
 {
- "at": "2026-12-07T05:05:29+09:00",
+ "at": "2026-12-07T11:01:41+09:00",
  "orgs": 231,
- "failed": [],
+ "failed": [
+  {
+   "org": "전라남도 해남군청",
+   "error": "SSLError: HTTPSConnectionPool(host='eminwon.haenam.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/nt"
+  }
+ ],
  "stale": [],
  "empty": [
   {
