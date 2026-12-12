@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-12T09:26:58+09:00",
-  "finished_at": "2026-12-12T10:46:42+09:00",
+  "started_at": "2026-12-12T12:09:03+09:00",
+  "finished_at": "2026-12-12T13:35:00+09:00",
   "options": {
     "groups": [
       "base",
@@ -21,8 +21,8 @@
       "seoul"
     ]
   },
-  "total_kept": 4669,
-  "total_excluded": 1094,
+  "total_kept": 5333,
+  "total_excluded": 1184,
   "orgs": [
     {
       "org": "중구",
@@ -38,20 +38,18 @@
         },
         {
           "board": "새올 고시공고",
-          "listed": 30,
-          "matched": 1,
-          "excluded": 1,
-          "error": null,
-          "newest": "2026-12-11",
-          "recheck": 4
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "SSLError: HTTPSConnectionPool(host='eminwon.junggu.ulsan.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
         }
       ],
-      "ok": true,
-      "requests": 24,
-      "detail_ok": 16,
+      "ok": false,
+      "requests": 23,
+      "detail_ok": 12,
       "detail_fail": 1,
-      "kept": 21,
-      "excluded": 2
+      "kept": 20,
+      "excluded": 1
     },
     {
       "org": "남구",
@@ -77,7 +75,7 @@
         }
       ],
       "ok": true,
-      "requests": 26,
+      "requests": 25,
       "detail_ok": 17,
       "detail_fail": 0,
       "kept": 24,
@@ -107,7 +105,7 @@
         }
       ],
       "ok": true,
-      "requests": 24,
+      "requests": 26,
       "detail_ok": 18,
       "detail_fail": 0,
       "kept": 23,
@@ -308,7 +306,7 @@
         }
       ],
       "ok": true,
-      "requests": 27,
+      "requests": 24,
       "detail_ok": 18,
       "detail_fail": 0,
       "kept": 27,
@@ -493,7 +491,7 @@
         }
       ],
       "ok": true,
-      "requests": 21,
+      "requests": 18,
       "detail_ok": 16,
       "detail_fail": 0,
       "kept": 22,
@@ -515,8 +513,8 @@
       ],
       "ok": true,
       "requests": 8,
-      "detail_ok": 4,
-      "detail_fail": 1,
+      "detail_ok": 5,
+      "detail_fail": 0,
       "kept": 16,
       "excluded": 6
     },
@@ -592,7 +590,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.sasang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.sasang.go.kr', port=443) at 0x7a902d753440>, 'Connection to eminwon.sasang.go.kr "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.sasang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.sasang.go.kr', port=443) at 0x7c009c7c3140>, 'Connection to eminwon.sasang.go.kr "
         }
       ],
       "ok": false,
@@ -616,7 +614,7 @@
         }
       ],
       "ok": true,
-      "requests": 27,
+      "requests": 28,
       "detail_ok": 23,
       "detail_fail": 0,
       "kept": 47,
@@ -629,18 +627,18 @@
         {
           "board": "누리집 게시판",
           "listed": 100,
-          "matched": 8,
-          "excluded": 3,
+          "matched": 7,
+          "excluded": 2,
           "error": null,
-          "newest": "2026-12-11"
+          "newest": "2026-12-12"
         }
       ],
       "ok": true,
       "requests": 6,
       "detail_ok": 5,
       "detail_fail": 0,
-      "kept": 8,
-      "excluded": 3
+      "kept": 7,
+      "excluded": 2
     },
     {
       "org": "충청북도 충주시청",
@@ -698,7 +696,7 @@
         }
       ],
       "ok": true,
-      "requests": 11,
+      "requests": 10,
       "detail_ok": 9,
       "detail_fail": 0,
       "kept": 10,
@@ -741,8 +739,8 @@
       ],
       "ok": true,
       "requests": 48,
-      "detail_ok": 42,
-      "detail_fail": 1,
+      "detail_ok": 43,
+      "detail_fail": 0,
       "kept": 47,
       "excluded": 3
     },
@@ -753,7 +751,7 @@
         {
           "board": "새올 고시공고",
           "listed": 60,
-          "matched": 17,
+          "matched": 18,
           "excluded": 1,
           "error": null,
           "newest": "2026-12-11",
@@ -761,10 +759,10 @@
         }
       ],
       "ok": true,
-      "requests": 23,
-      "detail_ok": 19,
+      "requests": 24,
+      "detail_ok": 20,
       "detail_fail": 0,
-      "kept": 17,
+      "kept": 18,
       "excluded": 1
     },
     {
@@ -776,7 +774,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jincheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jincheon.go.kr', port=443) at 0x7be08a10ae10>, 'Connection to eminwon.jincheon."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jincheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jincheon.go.kr', port=443) at 0x7de772b72d20>, 'Connection to eminwon.jincheon."
         }
       ],
       "ok": false,
@@ -899,7 +897,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.brcn.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.brcn.go.kr', port=443) at 0x7309c7bc76e0>, 'Connection to eminwon.brcn.go.kr timed "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.brcn.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.brcn.go.kr', port=443) at 0x7f8197e0ebd0>, 'Connection to eminwon.brcn.go.kr timed "
         }
       ],
       "ok": false,
@@ -924,7 +922,7 @@
         }
       ],
       "ok": true,
-      "requests": 15,
+      "requests": 14,
       "detail_ok": 11,
       "detail_fail": 0,
       "kept": 23,
@@ -945,7 +943,7 @@
         }
       ],
       "ok": true,
-      "requests": 32,
+      "requests": 34,
       "detail_ok": 27,
       "detail_fail": 0,
       "kept": 37,
@@ -1008,9 +1006,9 @@
         }
       ],
       "ok": true,
-      "requests": 17,
-      "detail_ok": 15,
-      "detail_fail": 0,
+      "requests": 23,
+      "detail_ok": 13,
+      "detail_fail": 2,
       "kept": 24,
       "excluded": 13
     },
@@ -1188,7 +1186,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.dong.daegu.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.dong.daegu.kr', port=443) at 0x74e5d4135400>, 'Connection to eminwon.dong.daegu."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.dong.daegu.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.dong.daegu.kr', port=443) at 0x73bbd01792b0>, 'Connection to eminwon.dong.daegu."
         }
       ],
       "ok": false,
@@ -1297,7 +1295,7 @@
         }
       ],
       "ok": true,
-      "requests": 18,
+      "requests": 20,
       "detail_ok": 14,
       "detail_fail": 0,
       "kept": 26,
@@ -1834,7 +1832,7 @@
         }
       ],
       "ok": true,
-      "requests": 24,
+      "requests": 27,
       "detail_ok": 14,
       "detail_fail": 3,
       "kept": 38,
@@ -1891,7 +1889,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gyeongju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gyeongju.go.kr', port=443) at 0x7251caf4aab0>, 'Connection to eminwon.gyeongju."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gyeongju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gyeongju.go.kr', port=443) at 0x726749d6e7b0>, 'Connection to eminwon.gyeongju."
         }
       ],
       "ok": false,
@@ -1952,7 +1950,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gumi.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gumi.go.kr', port=443) at 0x7251cacdea50>, 'Connection to eminwon.gumi.go.kr timed "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gumi.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gumi.go.kr', port=443) at 0x726749b8bf50>, 'Connection to eminwon.gumi.go.kr timed "
         }
       ],
       "ok": false,
@@ -1989,20 +1987,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 53,
-          "excluded": 9,
-          "error": null,
-          "newest": "2026-12-12",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
         }
       ],
-      "ok": true,
-      "requests": 49,
-      "detail_ok": 46,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 53,
-      "excluded": 9
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "경상북도 상주시청",
@@ -2031,18 +2027,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.gbmg.go.kr', port=443): Read timed out. (read timeout=60)"
+          "listed": 90,
+          "matched": 62,
+          "excluded": 6,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 64,
+      "detail_ok": 61,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 62,
+      "excluded": 6
     },
     {
       "org": "경상북도 경산시청",
@@ -2059,7 +2057,7 @@
         }
       ],
       "ok": true,
-      "requests": 34,
+      "requests": 37,
       "detail_ok": 30,
       "detail_fail": 0,
       "kept": 30,
@@ -2095,7 +2093,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.cs.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.cs.go.kr', port=443) at 0x7251ca9cf500>, 'Connection to eminwon.cs.go.kr timed out. ("
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.cs.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.cs.go.kr', port=443) at 0x726749d6c3e0>, 'Connection to eminwon.cs.go.kr timed out. ("
         }
       ],
       "ok": false,
@@ -2182,7 +2180,7 @@
         }
       ],
       "ok": true,
-      "requests": 35,
+      "requests": 37,
       "detail_ok": 30,
       "detail_fail": 0,
       "kept": 35,
@@ -2203,7 +2201,7 @@
         }
       ],
       "ok": true,
-      "requests": 31,
+      "requests": 33,
       "detail_ok": 29,
       "detail_fail": 0,
       "kept": 28,
@@ -2224,9 +2222,9 @@
         }
       ],
       "ok": true,
-      "requests": 29,
-      "detail_ok": 21,
-      "detail_fail": 2,
+      "requests": 26,
+      "detail_ok": 22,
+      "detail_fail": 1,
       "kept": 24,
       "excluded": 1
     },
@@ -2287,7 +2285,7 @@
         }
       ],
       "ok": true,
-      "requests": 53,
+      "requests": 52,
       "detail_ok": 49,
       "detail_fail": 0,
       "kept": 58,
@@ -2342,7 +2340,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.ui4u.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.ui4u.go.kr', port=443) at 0x725c5ed4f380>, 'Connection to eminwon.ui4u.go.kr timed "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.ui4u.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.ui4u.go.kr', port=443) at 0x7f078a34b680>, 'Connection to eminwon.ui4u.go.kr timed "
         }
       ],
       "ok": false,
@@ -2367,7 +2365,7 @@
         }
       ],
       "ok": true,
-      "requests": 15,
+      "requests": 16,
       "detail_ok": 7,
       "detail_fail": 2,
       "kept": 33,
@@ -2430,7 +2428,7 @@
         }
       ],
       "ok": true,
-      "requests": 30,
+      "requests": 31,
       "detail_ok": 27,
       "detail_fail": 0,
       "kept": 38,
@@ -2535,9 +2533,9 @@
         }
       ],
       "ok": true,
-      "requests": 18,
-      "detail_ok": 13,
-      "detail_fail": 0,
+      "requests": 17,
+      "detail_ok": 12,
+      "detail_fail": 1,
       "kept": 18,
       "excluded": 9
     },
@@ -2556,9 +2554,9 @@
         }
       ],
       "ok": true,
-      "requests": 17,
-      "detail_ok": 14,
-      "detail_fail": 0,
+      "requests": 24,
+      "detail_ok": 10,
+      "detail_fail": 4,
       "kept": 14,
       "excluded": 2
     },
@@ -2577,9 +2575,9 @@
         }
       ],
       "ok": true,
-      "requests": 21,
-      "detail_ok": 12,
-      "detail_fail": 3,
+      "requests": 22,
+      "detail_ok": 14,
+      "detail_fail": 1,
       "kept": 24,
       "excluded": 13
     },
@@ -2618,7 +2616,7 @@
         }
       ],
       "ok": true,
-      "requests": 18,
+      "requests": 20,
       "detail_ok": 12,
       "detail_fail": 0,
       "kept": 19,
@@ -2701,7 +2699,7 @@
         }
       ],
       "ok": true,
-      "requests": 35,
+      "requests": 37,
       "detail_ok": 23,
       "detail_fail": 1,
       "kept": 47,
@@ -2785,7 +2783,7 @@
         }
       ],
       "ok": true,
-      "requests": 16,
+      "requests": 15,
       "detail_ok": 11,
       "detail_fail": 0,
       "kept": 22,
@@ -2821,7 +2819,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yangju.go.kr', port=443) at 0x725c5e820110>, 'Connection to eminwon.yangju.go.kr "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yangju.go.kr', port=443) at 0x7f0788ffa930>, 'Connection to eminwon.yangju.go.kr "
         }
       ],
       "ok": false,
@@ -2858,20 +2856,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 14,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-11",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeoju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeoju.go.kr', port=443) at 0x7f0789eebef0>, 'Connection to eminwon.yeoju.go.kr tim"
         }
       ],
-      "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 16,
-      "excluded": 5
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "경기도 연천군청",
@@ -2942,18 +2938,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x79019f271df0>, 'Connection to eminwon.changwon."
+          "listed": 90,
+          "matched": 34,
+          "excluded": 6,
+          "error": null,
+          "newest": "2026-12-12",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 27,
+      "detail_ok": 24,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 35,
+      "excluded": 6
     },
     {
       "org": "진주시청",
@@ -2964,7 +2962,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jinju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jinju.go.kr', port=443) at 0x79019f271df0>, 'Connection to eminwon.jinju.go.kr tim"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jinju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jinju.go.kr', port=443) at 0x709d19c198b0>, 'Connection to eminwon.jinju.go.kr tim"
         }
       ],
       "ok": false,
@@ -2980,18 +2978,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.tongyeong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.tongyeong.go.kr', port=443) at 0x79019f2725d0>, 'Connection to eminwon.tongyeo"
+          "listed": 90,
+          "matched": 33,
+          "excluded": 14,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 27,
+      "detail_ok": 24,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 34,
+      "excluded": 14
     },
     {
       "org": "사천시청",
@@ -3002,7 +3002,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.sacheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.sacheon.go.kr', port=443) at 0x79019f272f60>, 'Connection to eminwon.sacheon.go."
+          "error": "SSLError: HTTPSConnectionPool(host='eminwon.sacheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')"
         }
       ],
       "ok": false,
@@ -3018,18 +3018,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gimhae.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gimhae.go.kr', port=443) at 0x79019f274110>, 'Connection to eminwon.gimhae.go.kr "
+          "listed": 90,
+          "matched": 37,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 25,
+      "detail_ok": 22,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 37,
+      "excluded": 7
     },
     {
       "org": "밀양시청",
@@ -3040,7 +3042,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.miryang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.miryang.go.kr', port=443) at 0x79019f272e70>, 'Connection to eminwon.miryang.go."
+          "error": "ConnectionError: HTTPSConnectionPool(host='eminwon.miryang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by NameResolutionError(\"HTTPSConnection(host='eminwon.miryang.go.kr', port=443): Failed to resolve 'eminwon.miryang.go.kr' ([Errno -3"
         }
       ],
       "ok": false,
@@ -3056,18 +3058,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.geoje.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.geoje.go.kr', port=443) at 0x79019f2713a0>, 'Connection to eminwon.geoje.go.kr tim"
+          "listed": 90,
+          "matched": 39,
+          "excluded": 10,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 21,
+      "detail_ok": 18,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 40,
+      "excluded": 10
     },
     {
       "org": "양산시청",
@@ -3075,18 +3079,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangsan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yangsan.go.kr', port=443) at 0x79019f275dc0>, 'Connection to eminwon.yangsan.go."
+          "listed": 90,
+          "matched": 26,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 24,
+      "detail_ok": 21,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 27,
+      "excluded": 7
     },
     {
       "org": "의령군청",
@@ -3097,7 +3103,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.uiryeong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.uiryeong.go.kr', port=443) at 0x79019f276a80>, 'Connection to eminwon.uiryeong."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.uiryeong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.uiryeong.go.kr', port=443) at 0x709d19c1a120>, 'Connection to eminwon.uiryeong."
         }
       ],
       "ok": false,
@@ -3113,18 +3119,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.haman.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.haman.go.kr', port=443) at 0x79019f271af0>, 'Connection to eminwon.haman.go.kr tim"
+          "listed": 90,
+          "matched": 55,
+          "excluded": 4,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 41,
+      "detail_ok": 38,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 55,
+      "excluded": 4
     },
     {
       "org": "창녕군청",
@@ -3132,18 +3140,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.cng.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.cng.go.kr', port=443) at 0x79019f270fb0>, 'Connection to eminwon.cng.go.kr timed out"
+          "listed": 90,
+          "matched": 53,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 40,
+      "detail_ok": 37,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 53,
+      "excluded": 7
     },
     {
       "org": "고성군청",
@@ -3151,18 +3161,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.goseong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.goseong.go.kr', port=443) at 0x79019f274170>, 'Connection to eminwon.goseong.go."
+          "listed": 90,
+          "matched": 58,
+          "excluded": 5,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 53,
+      "detail_ok": 50,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 60,
+      "excluded": 5
     },
     {
       "org": "남해군청",
@@ -3170,18 +3182,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.namhae.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.namhae.go.kr', port=443) at 0x79019f2772c0>, 'Connection to eminwon.namhae.go.kr "
+          "listed": 90,
+          "matched": 60,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 42,
+      "detail_ok": 39,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 61,
+      "excluded": 7
     },
     {
       "org": "하동군청",
@@ -3189,18 +3203,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.hadong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.hadong.go.kr', port=443) at 0x79019f270fb0>, 'Connection to eminwon.hadong.go.kr "
+          "listed": 90,
+          "matched": 54,
+          "excluded": 8,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 52,
+      "detail_ok": 49,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 54,
+      "excluded": 8
     },
     {
       "org": "산청군청",
@@ -3211,7 +3227,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.sancheong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.sancheong.go.kr', port=443) at 0x79019f272690>, 'Connection to eminwon.sancheo"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.sancheong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.sancheong.go.kr', port=443) at 0x709d19fa54f0>, 'Connection to eminwon.sancheo"
         }
       ],
       "ok": false,
@@ -3246,18 +3262,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.geochang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.geochang.go.kr', port=443) at 0x79019f2763f0>, 'Connection to eminwon.geochang."
+          "listed": 60,
+          "matched": 41,
+          "excluded": 1,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 2
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 43,
+      "detail_ok": 41,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 41,
+      "excluded": 1
     },
     {
       "org": "합천군청",
@@ -3265,18 +3283,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.hc.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.hc.go.kr', port=443) at 0x79019f276de0>, 'Connection to eminwon.hc.go.kr timed out. ("
+          "listed": 90,
+          "matched": 36,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 38,
+      "detail_ok": 34,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 36,
+      "excluded": 7
     },
     {
       "org": "인천광역시 제물포구청",
@@ -3334,7 +3354,7 @@
         }
       ],
       "ok": true,
-      "requests": 16,
+      "requests": 20,
       "detail_ok": 10,
       "detail_fail": 1,
       "kept": 19,
@@ -3389,7 +3409,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.icbp.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.icbp.go.kr', port=443) at 0x76c64a3945c0>, 'Connection to eminwon.icbp.go.kr timed "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.icbp.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.icbp.go.kr', port=443) at 0x7f0f42f0bce0>, 'Connection to eminwon.icbp.go.kr timed "
         }
       ],
       "ok": false,
@@ -3408,7 +3428,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gyeyang.go.kr', port=443): Max retries exceeded with url: /open_content/main/open_info/admin/job.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gyeyang.go.kr', port=443) at 0x76c649a8d5b0>, 'Connection to www.gyeyang.go.kr timed out. (conn"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gyeyang.go.kr', port=443): Max retries exceeded with url: /open_content/main/open_info/admin/job.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gyeyang.go.kr', port=443) at 0x7f0f42f0af00>, 'Connection to www.gyeyang.go.kr timed out. (conn"
         }
       ],
       "ok": false,
@@ -3433,7 +3453,7 @@
         }
       ],
       "ok": true,
-      "requests": 22,
+      "requests": 21,
       "detail_ok": 16,
       "detail_fail": 0,
       "kept": 30,
@@ -3507,18 +3527,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jejusi.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jejusi.go.kr', port=443) at 0x7016610e5b20>, 'Connection to eminwon.jejusi.go.kr "
+          "listed": 90,
+          "matched": 53,
+          "excluded": 6,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 55,
+      "detail_ok": 52,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 54,
+      "excluded": 6
     },
     {
       "org": "서귀포시청",
@@ -3526,18 +3548,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.seogwipo.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.seogwipo.go.kr', port=443) at 0x7016610e6360>, 'Connection to eminwon.seogwipo."
+          "listed": 90,
+          "matched": 67,
+          "excluded": 1,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 1
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 87,
+      "detail_ok": 66,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 67,
+      "excluded": 1
     },
     {
       "org": "전북특별자치도 전주시청",
@@ -3548,7 +3572,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "SSLError: HTTPSConnectionPool(host='eminwon.jeonju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+          "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.jeonju.go.kr', port=443): Read timed out. (read timeout=60)"
         }
       ],
       "ok": false,
@@ -3615,7 +3639,7 @@
         }
       ],
       "ok": true,
-      "requests": 36,
+      "requests": 40,
       "detail_ok": 33,
       "detail_fail": 0,
       "kept": 51,
@@ -3630,7 +3654,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.namwon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.namwon.go.kr', port=443) at 0x74b5ad0f1eb0>, 'Connection to eminwon.namwon.go.kr "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.namwon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.namwon.go.kr', port=443) at 0x7cab45639b50>, 'Connection to eminwon.namwon.go.kr "
         }
       ],
       "ok": false,
@@ -3676,7 +3700,7 @@
         }
       ],
       "ok": true,
-      "requests": 32,
+      "requests": 35,
       "detail_ok": 29,
       "detail_fail": 0,
       "kept": 34,
@@ -3717,7 +3741,7 @@
         }
       ],
       "ok": true,
-      "requests": 23,
+      "requests": 24,
       "detail_ok": 21,
       "detail_fail": 0,
       "kept": 21,
@@ -3815,7 +3839,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.buan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.buan.go.kr', port=443) at 0x74b5acfe5e50>, 'Connection to eminwon.buan.go.kr timed "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.buan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.buan.go.kr', port=443) at 0x7cab4541e9f0>, 'Connection to eminwon.buan.go.kr timed "
         }
       ],
       "ok": false,
@@ -3861,7 +3885,7 @@
         }
       ],
       "ok": true,
-      "requests": 24,
+      "requests": 25,
       "detail_ok": 21,
       "detail_fail": 0,
       "kept": 35,
@@ -3876,7 +3900,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.suncheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.suncheon.go.kr', port=443) at 0x79f43222f710>, 'Connection to eminwon.suncheon."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.suncheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.suncheon.go.kr', port=443) at 0x7573828ab080>, 'Connection to eminwon.suncheon."
         }
       ],
       "ok": false,
@@ -3901,9 +3925,9 @@
         }
       ],
       "ok": true,
-      "requests": 45,
-      "detail_ok": 27,
-      "detail_fail": 3,
+      "requests": 41,
+      "detail_ok": 25,
+      "detail_fail": 5,
       "kept": 50,
       "excluded": 17
     },
@@ -3936,7 +3960,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.damyang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.damyang.jeonnam.kr', port=443) at 0x79f4320d1760>, 'Connection to eminwon.d"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.damyang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.damyang.jeonnam.kr', port=443) at 0x757382263c80>, 'Connection to eminwon.d"
         }
       ],
       "ok": false,
@@ -4002,8 +4026,8 @@
       ],
       "ok": true,
       "requests": 11,
-      "detail_ok": 7,
-      "detail_fail": 1,
+      "detail_ok": 8,
+      "detail_fail": 0,
       "kept": 11,
       "excluded": 5
     },
@@ -4022,7 +4046,7 @@
         }
       ],
       "ok": true,
-      "requests": 38,
+      "requests": 49,
       "detail_ok": 34,
       "detail_fail": 0,
       "kept": 38,
@@ -4043,9 +4067,9 @@
         }
       ],
       "ok": true,
-      "requests": 11,
-      "detail_ok": 7,
-      "detail_fail": 0,
+      "requests": 12,
+      "detail_ok": 6,
+      "detail_fail": 1,
       "kept": 29,
       "excluded": 6
     },
@@ -4079,7 +4103,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gangjin.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gangjin.go.kr', port=443) at 0x79f431eb4d10>, 'Connection to eminwon.gangjin.go."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gangjin.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gangjin.go.kr', port=443) at 0x7573822a2510>, 'Connection to eminwon.gangjin.go."
         }
       ],
       "ok": false,
@@ -4116,20 +4140,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 60,
-          "matched": 38,
-          "excluded": 10,
-          "error": null,
-          "newest": "2026-12-11",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "SSLError: HTTPSConnectionPool(host='eminwon.yeongam.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
         }
       ],
-      "ok": true,
-      "requests": 37,
-      "detail_ok": 28,
-      "detail_fail": 1,
-      "kept": 38,
-      "excluded": 10
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
+      "detail_fail": 0,
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 무안군청",
@@ -4146,9 +4168,9 @@
         }
       ],
       "ok": true,
-      "requests": 41,
-      "detail_ok": 29,
-      "detail_fail": 2,
+      "requests": 42,
+      "detail_ok": 28,
+      "detail_fail": 3,
       "kept": 30,
       "excluded": 4
     },
@@ -4167,9 +4189,9 @@
         }
       ],
       "ok": true,
-      "requests": 39,
-      "detail_ok": 19,
-      "detail_fail": 7,
+      "requests": 36,
+      "detail_ok": 22,
+      "detail_fail": 4,
       "kept": 26,
       "excluded": 5
     },
@@ -4182,7 +4204,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeonggwang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeonggwang.jeonnam.kr', port=443) at 0x79f4314a41a0>, 'Connection to emi"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeonggwang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeonggwang.jeonnam.kr', port=443) at 0x7573822b0620>, 'Connection to emi"
         }
       ],
       "ok": false,
@@ -4248,9 +4270,9 @@
         }
       ],
       "ok": true,
-      "requests": 43,
-      "detail_ok": 36,
-      "detail_fail": 1,
+      "requests": 39,
+      "detail_ok": 37,
+      "detail_fail": 0,
       "kept": 40,
       "excluded": 2
     },
@@ -4538,9 +4560,9 @@
         }
       ],
       "ok": true,
-      "requests": 18,
-      "detail_ok": 11,
-      "detail_fail": 1,
+      "requests": 15,
+      "detail_ok": 12,
+      "detail_fail": 0,
       "kept": 27,
       "excluded": 8
     },
@@ -4571,18 +4593,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangcheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yangcheon.go.kr', port=443) at 0x79906e038e60>, 'Connection to eminwon.yangche"
+          "listed": 60,
+          "matched": 18,
+          "excluded": 10,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 3
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 9,
+      "detail_ok": 7,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 18,
+      "excluded": 10
     },
     {
       "org": "서울특별시 강서구청",
@@ -4653,18 +4677,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.ydp.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.ydp.go.kr', port=443) at 0x79906ef6ff50>, 'Connection to eminwon.ydp.go.kr timed out"
+          "listed": 90,
+          "matched": 28,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-11",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 20,
+      "detail_ok": 17,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 29,
+      "excluded": 7
     },
     {
       "org": "서울특별시 동작구청",
@@ -4743,9 +4769,9 @@
         }
       ],
       "ok": true,
-      "requests": 19,
-      "detail_ok": 12,
-      "detail_fail": 1,
+      "requests": 17,
+      "detail_ok": 13,
+      "detail_fail": 0,
       "kept": 21,
       "excluded": 9
     },
@@ -4776,30 +4802,31 @@
       "boards": [
         {
           "board": "누리집 게시판",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/02 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gangdong.go.kr', port=443) at 0x79906e0bb7a0>, 'Connection to www.gangdong.go.kr timed out. (connect timeout=60)"
+          "listed": 10,
+          "matched": 9,
+          "excluded": 3,
+          "error": null,
+          "newest": "2026-12-11"
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 5,
+      "detail_ok": 4,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 9,
+      "excluded": 3
     }
   ],
   "attach": {
-    "targets": 2531,
-    "reused": 2053,
-    "notices_ok": 2409,
-    "notices_partial": 70,
-    "notices_failed": 32,
+    "targets": 2970,
+    "reused": 2807,
+    "notices_ok": 2842,
+    "notices_partial": 73,
+    "notices_failed": 35,
     "notices_skipped": 20,
-    "files_ok": 3084,
-    "files_error": 114,
-    "files_skipped": 339,
-    "requests": 631
+    "files_ok": 3589,
+    "files_error": 121,
+    "files_skipped": 406,
+    "requests": 245
   }
 }
