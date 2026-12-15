@@ -1,10 +1,18 @@
 {
- "at": "2026-12-14T13:37:21+09:00",
+ "at": "2026-12-15T11:57:57+09:00",
  "orgs": 231,
  "failed": [
   {
    "org": "사천시청",
    "error": "SSLError: HTTPSConnectionPool(host='eminwon.sacheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/n"
+  },
+  {
+   "org": "전라남도 광양시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='gwangyang.go.kr', port=443): Max retries exceeded with url: /saeol/gosi.es?mid"
+  },
+  {
+   "org": "전라남도 장흥군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jangheung.go.kr', port=443): Max retries exceeded with url: /emwp/gov/"
   }
  ],
  "stale": [],
@@ -36,10 +44,6 @@
   {
    "org": "전북특별자치도 진안군청",
    "board": "새올 채용·일반공고"
-  },
-  {
-   "org": "전라남도 완도군청",
-   "board": "새올 고시공고"
   }
  ]
 }

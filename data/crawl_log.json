@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-14T11:57:02+09:00",
-  "finished_at": "2026-12-14T13:36:51+09:00",
+  "started_at": "2026-12-15T10:13:35+09:00",
+  "finished_at": "2026-12-15T11:57:27+09:00",
   "options": {
     "groups": [
       "base",
@@ -21,8 +21,8 @@
       "seoul"
     ]
   },
-  "total_kept": 6365,
-  "total_excluded": 1440,
+  "total_kept": 5018,
+  "total_excluded": 1139,
   "orgs": [
     {
       "org": "중구",
@@ -30,100 +30,12 @@
       "boards": [
         {
           "board": "새올 채용공고",
-          "listed": 30,
-          "matched": 30,
+          "listed": 20,
+          "matched": 19,
           "excluded": 1,
           "error": null,
-          "newest": "2026-12-11"
-        },
-        {
-          "board": "새올 고시공고",
-          "listed": 30,
-          "matched": 2,
-          "excluded": 2,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 3
-        }
-      ],
-      "ok": true,
-      "requests": 31,
-      "detail_ok": 23,
-      "detail_fail": 1,
-      "kept": 32,
-      "excluded": 3
-    },
-    {
-      "org": "남구",
-      "source_org": "울산광역시 남구청",
-      "boards": [
-        {
-          "board": "새올 채용공고",
-          "listed": 30,
-          "matched": 25,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 3
-        },
-        {
-          "board": "새올 고시공고",
-          "listed": 30,
-          "matched": 15,
-          "excluded": 6,
-          "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 1
-        }
-      ],
-      "ok": true,
-      "requests": 39,
-      "detail_ok": 27,
-      "detail_fail": 0,
-      "kept": 40,
-      "excluded": 11
-    },
-    {
-      "org": "동구",
-      "source_org": "울산광역시 동구청",
-      "boards": [
-        {
-          "board": "새올 채용공고",
-          "listed": 30,
-          "matched": 28,
-          "excluded": 1,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 1
-        },
-        {
-          "board": "새올 고시공고",
-          "listed": 30,
-          "matched": 5,
-          "excluded": 3,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 2
-        }
-      ],
-      "ok": true,
-      "requests": 33,
-      "detail_ok": 25,
-      "detail_fail": 0,
-      "kept": 33,
-      "excluded": 4
-    },
-    {
-      "org": "북구",
-      "source_org": "울산광역시 북구청",
-      "boards": [
-        {
-          "board": "새올 채용공고",
-          "listed": 30,
-          "matched": 28,
-          "excluded": 4,
-          "error": null,
-          "newest": "2026-12-14"
         },
         {
           "board": "새올 고시공고",
@@ -131,15 +43,104 @@
           "matched": 4,
           "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 2
         }
       ],
       "ok": true,
-      "requests": 29,
+      "requests": 25,
+      "detail_ok": 11,
+      "detail_fail": 3,
+      "kept": 23,
+      "excluded": 5
+    },
+    {
+      "org": "남구",
+      "source_org": "울산광역시 남구청",
+      "boards": [
+        {
+          "board": "새올 채용공고",
+          "listed": 20,
+          "matched": 17,
+          "excluded": 2,
+          "error": null,
+          "newest": "2026-12-14",
+          "recheck": 2
+        },
+        {
+          "board": "새올 고시공고",
+          "listed": 30,
+          "matched": 17,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 1
+        }
+      ],
+      "ok": true,
+      "requests": 30,
       "detail_ok": 23,
       "detail_fail": 0,
-      "kept": 32,
+      "kept": 34,
+      "excluded": 9
+    },
+    {
+      "org": "동구",
+      "source_org": "울산광역시 동구청",
+      "boards": [
+        {
+          "board": "새올 채용공고",
+          "listed": 20,
+          "matched": 18,
+          "excluded": 0,
+          "error": null,
+          "newest": "2026-12-14",
+          "recheck": 1
+        },
+        {
+          "board": "새올 고시공고",
+          "listed": 30,
+          "matched": 4,
+          "excluded": 3,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 4
+        }
+      ],
+      "ok": true,
+      "requests": 25,
+      "detail_ok": 18,
+      "detail_fail": 0,
+      "kept": 22,
+      "excluded": 3
+    },
+    {
+      "org": "북구",
+      "source_org": "울산광역시 북구청",
+      "boards": [
+        {
+          "board": "새올 채용공고",
+          "listed": 20,
+          "matched": 18,
+          "excluded": 3,
+          "error": null,
+          "newest": "2026-12-14"
+        },
+        {
+          "board": "새올 고시공고",
+          "listed": 30,
+          "matched": 7,
+          "excluded": 5,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 3
+        }
+      ],
+      "ok": true,
+      "requests": 21,
+      "detail_ok": 16,
+      "detail_fail": 0,
+      "kept": 25,
       "excluded": 8
     },
     {
@@ -148,27 +149,27 @@
       "boards": [
         {
           "board": "울주군 채용공고",
-          "listed": 30,
-          "matched": 27,
-          "excluded": 1,
+          "listed": 10,
+          "matched": 8,
+          "excluded": 0,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         },
         {
           "board": "울주군 일반공고",
-          "listed": 30,
-          "matched": 2,
-          "excluded": 2,
+          "listed": 10,
+          "matched": 3,
+          "excluded": 1,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 31,
-      "detail_ok": 25,
+      "requests": 10,
+      "detail_ok": 8,
       "detail_fail": 0,
-      "kept": 29,
-      "excluded": 3
+      "kept": 11,
+      "excluded": 1
     },
     {
       "org": "울산시",
@@ -176,19 +177,19 @@
       "boards": [
         {
           "board": "울산시 고시공고",
-          "listed": 30,
-          "matched": 15,
-          "excluded": 4,
+          "listed": 10,
+          "matched": 3,
+          "excluded": 0,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 7,
-      "detail_ok": 4,
+      "requests": 2,
+      "detail_ok": 1,
       "detail_fail": 0,
-      "kept": 15,
-      "excluded": 4
+      "kept": 3,
+      "excluded": 0
     },
     {
       "org": "해운대구",
@@ -196,19 +197,19 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 22,
-          "excluded": 6,
+          "listed": 60,
+          "matched": 17,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 15,
-      "detail_ok": 12,
+      "requests": 10,
+      "detail_ok": 8,
       "detail_fail": 0,
-      "kept": 22,
-      "excluded": 6
+      "kept": 17,
+      "excluded": 5
     },
     {
       "org": "광주북구",
@@ -216,18 +217,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.bukgu.gwangju.kr', port=443): Read timed out. (read timeout=60)"
+          "listed": 90,
+          "matched": 22,
+          "excluded": 15,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 12,
+      "detail_ok": 9,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 22,
+      "excluded": 15
     },
     {
       "org": "대전서구",
@@ -237,18 +240,18 @@
           "board": "새올 채용·일반공고",
           "listed": 90,
           "matched": 45,
-          "excluded": 26,
+          "excluded": 25,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 24,
-      "detail_ok": 21,
+      "requests": 22,
+      "detail_ok": 19,
       "detail_fail": 0,
       "kept": 45,
-      "excluded": 26
+      "excluded": 25
     },
     {
       "org": "세종시",
@@ -257,19 +260,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 20,
-          "excluded": 10,
+          "matched": 18,
+          "excluded": 11,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 16,
-      "detail_ok": 13,
+      "requests": 13,
+      "detail_ok": 10,
       "detail_fail": 0,
-      "kept": 21,
-      "excluded": 10
+      "kept": 18,
+      "excluded": 11
     },
     {
       "org": "수원시",
@@ -278,18 +281,18 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 16,
-          "excluded": 4,
+          "matched": 19,
+          "excluded": 7,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
       "requests": 13,
       "detail_ok": 10,
       "detail_fail": 0,
-      "kept": 16,
-      "excluded": 4
+      "kept": 19,
+      "excluded": 7
     },
     {
       "org": "춘천시",
@@ -298,19 +301,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 30,
-          "excluded": 15,
+          "matched": 29,
+          "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
       "requests": 29,
-      "detail_ok": 20,
+      "detail_ok": 24,
       "detail_fail": 0,
-      "kept": 31,
-      "excluded": 15
+      "kept": 30,
+      "excluded": 10
     },
     {
       "org": "부산광역시 중구청",
@@ -338,19 +341,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 53,
-          "excluded": 9,
+          "matched": 54,
+          "excluded": 7,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 28,
-      "detail_ok": 25,
+      "requests": 26,
+      "detail_ok": 23,
       "detail_fail": 0,
-      "kept": 53,
-      "excluded": 9
+      "kept": 54,
+      "excluded": 7
     },
     {
       "org": "부산광역시 동구청",
@@ -358,20 +361,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 35,
-          "excluded": 6,
+          "listed": 60,
+          "matched": 19,
+          "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 25,
-      "detail_ok": 22,
+      "requests": 13,
+      "detail_ok": 11,
       "detail_fail": 0,
-      "kept": 35,
-      "excluded": 6
+      "kept": 19,
+      "excluded": 2
     },
     {
       "org": "부산광역시 영도구청",
@@ -379,20 +382,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 32,
-          "excluded": 6,
+          "listed": 60,
+          "matched": 16,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-11",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
+      "requests": 10,
+      "detail_ok": 8,
       "detail_fail": 0,
-      "kept": 33,
-      "excluded": 6
+      "kept": 16,
+      "excluded": 3
     },
     {
       "org": "부산광역시 부산진구청",
@@ -420,18 +423,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 31,
+          "matched": 28,
           "excluded": 15,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 27,
-      "detail_ok": 24,
+      "requests": 16,
+      "detail_ok": 13,
       "detail_fail": 0,
-      "kept": 34,
+      "kept": 31,
       "excluded": 15
     },
     {
@@ -441,19 +444,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 24,
-          "excluded": 4,
+          "matched": 33,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 26,
-      "detail_ok": 23,
+      "requests": 34,
+      "detail_ok": 31,
       "detail_fail": 0,
-      "kept": 24,
-      "excluded": 4
+      "kept": 33,
+      "excluded": 3
     },
     {
       "org": "부산광역시 북구청",
@@ -461,19 +464,19 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 18,
+          "listed": 60,
+          "matched": 16,
           "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 21,
-      "detail_ok": 18,
+      "requests": 20,
+      "detail_ok": 15,
       "detail_fail": 0,
-      "kept": 18,
+      "kept": 16,
       "excluded": 2
     },
     {
@@ -482,74 +485,11 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 30,
-          "excluded": 8,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 27,
-      "detail_ok": 24,
-      "detail_fail": 0,
-      "kept": 30,
-      "excluded": 8
-    },
-    {
-      "org": "부산광역시 금정구청",
-      "source_org": "부산광역시 금정구청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 29,
-          "excluded": 12,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 13,
-      "detail_ok": 10,
-      "detail_fail": 0,
-      "kept": 29,
-      "excluded": 12
-    },
-    {
-      "org": "부산광역시 강서구청",
-      "source_org": "부산광역시 강서구청",
-      "boards": [
-        {
-          "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 32,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 25,
-      "detail_ok": 22,
-      "detail_fail": 0,
-      "kept": 32,
-      "excluded": 5
-    },
-    {
-      "org": "부산광역시 연제구청",
-      "source_org": "부산광역시 연제구청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
+          "listed": 60,
           "matched": 25,
-          "excluded": 5,
+          "excluded": 7,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
@@ -558,7 +498,70 @@
       "detail_ok": 18,
       "detail_fail": 0,
       "kept": 25,
+      "excluded": 7
+    },
+    {
+      "org": "부산광역시 금정구청",
+      "source_org": "부산광역시 금정구청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 27,
+          "excluded": 9,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 12,
+      "detail_ok": 9,
+      "detail_fail": 0,
+      "kept": 27,
+      "excluded": 9
+    },
+    {
+      "org": "부산광역시 강서구청",
+      "source_org": "부산광역시 강서구청",
+      "boards": [
+        {
+          "board": "새올 고시공고",
+          "listed": 90,
+          "matched": 33,
+          "excluded": 5,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 26,
+      "detail_ok": 23,
+      "detail_fail": 0,
+      "kept": 33,
       "excluded": 5
+    },
+    {
+      "org": "부산광역시 연제구청",
+      "source_org": "부산광역시 연제구청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 60,
+          "matched": 18,
+          "excluded": 4,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 13,
+      "detail_ok": 10,
+      "detail_fail": 0,
+      "kept": 18,
+      "excluded": 4
     },
     {
       "org": "부산광역시 수영구청",
@@ -588,7 +591,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectionError: HTTPSConnectionPool(host='eminwon.sasang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by NewConnectionError(\"HTTPSConnection(host='eminwon.sasang.go.kr', port=443): Failed to establish a new connection: [Errno 111] Conne"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.sasang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.sasang.go.kr', port=443) at 0x7dfb5fe0f9e0>, 'Connection to eminwon.sasang.go.kr "
         }
       ],
       "ok": false,
@@ -605,17 +608,17 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 49,
+          "matched": 52,
           "excluded": 8,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 25,
-      "detail_ok": 22,
+      "requests": 28,
+      "detail_ok": 24,
       "detail_fail": 0,
-      "kept": 49,
+      "kept": 52,
       "excluded": 8
     },
     {
@@ -625,18 +628,18 @@
         {
           "board": "누리집 게시판",
           "listed": 100,
-          "matched": 12,
-          "excluded": 6,
+          "matched": 19,
+          "excluded": 9,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 7,
-      "detail_ok": 6,
+      "requests": 11,
+      "detail_ok": 10,
       "detail_fail": 0,
-      "kept": 12,
-      "excluded": 6
+      "kept": 19,
+      "excluded": 9
     },
     {
       "org": "충청북도 충주시청",
@@ -645,19 +648,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 39,
-          "excluded": 17,
+          "matched": 35,
+          "excluded": 13,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 26,
-      "detail_ok": 23,
+      "requests": 24,
+      "detail_ok": 21,
       "detail_fail": 0,
-      "kept": 40,
-      "excluded": 17
+      "kept": 35,
+      "excluded": 13
     },
     {
       "org": "충청북도 제천시청",
@@ -666,19 +669,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 46,
-          "excluded": 12,
+          "matched": 48,
+          "excluded": 13,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 30,
-      "detail_ok": 27,
+      "requests": 34,
+      "detail_ok": 31,
       "detail_fail": 0,
-      "kept": 46,
-      "excluded": 12
+      "kept": 49,
+      "excluded": 13
     },
     {
       "org": "충청북도 보은군청",
@@ -686,17 +689,18 @@
       "boards": [
         {
           "board": "누리집 게시판",
-          "listed": 0,
-          "matched": 0,
+          "listed": 10,
+          "matched": 9,
           "excluded": 0,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.boeun.go.kr', port=443): Max retries exceeded with url: /www/selectBbsNttList.do?bbsNo=68&key=142 (Caused by NameResolutionError(\"HTTPSConnection(host='www.boeun.go.kr', port=443): Failed to resolve 'www.boeun.go.kr' ([Errno -3] Temporary failure in nam"
+          "error": null,
+          "newest": "2026-12-15"
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 10,
+      "detail_ok": 9,
       "detail_fail": 0,
-      "kept": 0,
+      "kept": 9,
       "excluded": 0
     },
     {
@@ -706,19 +710,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 38,
-          "excluded": 12,
+          "matched": 35,
+          "excluded": 11,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 31,
-      "detail_ok": 28,
+      "requests": 30,
+      "detail_ok": 27,
       "detail_fail": 0,
-      "kept": 38,
-      "excluded": 12
+      "kept": 35,
+      "excluded": 11
     },
     {
       "org": "충청북도 영동군청",
@@ -727,18 +731,18 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 51,
+          "matched": 44,
           "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 51,
-      "detail_ok": 45,
+      "requests": 38,
+      "detail_ok": 30,
       "detail_fail": 0,
-      "kept": 51,
+      "kept": 44,
       "excluded": 3
     },
     {
@@ -748,18 +752,18 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 29,
+          "matched": 32,
           "excluded": 1,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 35,
-      "detail_ok": 31,
-      "detail_fail": 0,
-      "kept": 29,
+      "requests": 42,
+      "detail_ok": 34,
+      "detail_fail": 1,
+      "kept": 32,
       "excluded": 1
     },
     {
@@ -771,7 +775,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jincheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jincheon.go.kr', port=443) at 0x711b612bf050>, 'Connection to eminwon.jincheon."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jincheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jincheon.go.kr', port=443) at 0x70147e0c27e0>, 'Connection to eminwon.jincheon."
         }
       ],
       "ok": false,
@@ -788,18 +792,18 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 35,
+          "matched": 44,
           "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 29,
-      "detail_ok": 26,
+      "requests": 37,
+      "detail_ok": 34,
       "detail_fail": 0,
-      "kept": 36,
+      "kept": 45,
       "excluded": 10
     },
     {
@@ -809,18 +813,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 34,
+          "matched": 38,
           "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 30,
-      "detail_ok": 27,
+      "requests": 33,
+      "detail_ok": 30,
       "detail_fail": 0,
-      "kept": 34,
+      "kept": 38,
       "excluded": 6
     },
     {
@@ -829,20 +833,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 46,
-          "excluded": 15,
+          "listed": 60,
+          "matched": 37,
+          "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 35,
-      "detail_ok": 32,
+      "requests": 31,
+      "detail_ok": 29,
       "detail_fail": 0,
-      "kept": 46,
-      "excluded": 15
+      "kept": 37,
+      "excluded": 10
     },
     {
       "org": "충청남도 천안시청",
@@ -854,7 +858,7 @@
           "matched": 20,
           "excluded": 2,
           "error": null,
-          "newest": "2026-12-11"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
@@ -871,19 +875,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 37,
-          "excluded": 9,
+          "matched": 34,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 23,
-      "detail_ok": 20,
+      "requests": 21,
+      "detail_ok": 18,
       "detail_fail": 0,
-      "kept": 37,
-      "excluded": 9
+      "kept": 34,
+      "excluded": 8
     },
     {
       "org": "충청남도 보령시청",
@@ -892,18 +896,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 39,
+          "matched": 45,
           "excluded": 9,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 16,
-      "detail_ok": 13,
+      "requests": 14,
+      "detail_ok": 11,
       "detail_fail": 0,
-      "kept": 39,
+      "kept": 46,
       "excluded": 9
     },
     {
@@ -913,18 +917,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 21,
+          "matched": 22,
           "excluded": 5,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 14,
-      "detail_ok": 11,
+      "requests": 15,
+      "detail_ok": 12,
       "detail_fail": 0,
-      "kept": 21,
+      "kept": 22,
       "excluded": 5
     },
     {
@@ -934,19 +938,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 35,
-          "excluded": 9,
+          "matched": 37,
+          "excluded": 11,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 30,
-      "detail_ok": 27,
+      "requests": 28,
+      "detail_ok": 25,
       "detail_fail": 0,
-      "kept": 36,
-      "excluded": 9
+      "kept": 38,
+      "excluded": 11
     },
     {
       "org": "충청남도 논산시청",
@@ -954,20 +958,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 43,
-          "excluded": 13,
+          "listed": 30,
+          "matched": 14,
+          "excluded": 2,
           "error": null,
           "newest": "",
-          "recheck": 5
+          "recheck": 3
         }
       ],
       "ok": true,
-      "requests": 32,
-      "detail_ok": 29,
+      "requests": 11,
+      "detail_ok": 10,
       "detail_fail": 0,
-      "kept": 45,
-      "excluded": 13
+      "kept": 15,
+      "excluded": 2
     },
     {
       "org": "충청남도 계룡시청",
@@ -975,20 +979,19 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 30,
-          "excluded": 7,
+          "listed": 30,
+          "matched": 16,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 27,
-      "detail_ok": 24,
+      "requests": 10,
+      "detail_ok": 9,
       "detail_fail": 0,
-      "kept": 30,
-      "excluded": 7
+      "kept": 16,
+      "excluded": 5
     },
     {
       "org": "충청남도 당진시청",
@@ -996,20 +999,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 32,
-          "excluded": 17,
+          "listed": 60,
+          "matched": 24,
+          "excluded": 13,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 23,
-      "detail_ok": 20,
+      "requests": 17,
+      "detail_ok": 15,
       "detail_fail": 0,
-      "kept": 33,
-      "excluded": 17
+      "kept": 25,
+      "excluded": 13
     },
     {
       "org": "충청남도 금산군청",
@@ -1018,18 +1021,18 @@
         {
           "board": "누리집 게시판",
           "listed": 30,
-          "matched": 19,
-          "excluded": 4,
+          "matched": 17,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 12,
-      "detail_ok": 9,
+      "requests": 8,
+      "detail_ok": 5,
       "detail_fail": 0,
-      "kept": 19,
-      "excluded": 4
+      "kept": 17,
+      "excluded": 3
     },
     {
       "org": "충청남도 부여군청",
@@ -1037,20 +1040,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 42,
-          "excluded": 10,
+          "listed": 60,
+          "matched": 34,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 37,
-      "detail_ok": 34,
+      "requests": 30,
+      "detail_ok": 28,
       "detail_fail": 0,
-      "kept": 43,
-      "excluded": 10
+      "kept": 34,
+      "excluded": 8
     },
     {
       "org": "충청남도 서천군청",
@@ -1058,20 +1061,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 54,
-          "excluded": 13,
+          "listed": 60,
+          "matched": 40,
+          "excluded": 9,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 46,
-      "detail_ok": 43,
+      "requests": 33,
+      "detail_ok": 31,
       "detail_fail": 0,
-      "kept": 55,
-      "excluded": 13
+      "kept": 41,
+      "excluded": 9
     },
     {
       "org": "충청남도 청양군청",
@@ -1079,20 +1082,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 43,
-          "excluded": 7,
+          "listed": 60,
+          "matched": 36,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 41,
-      "detail_ok": 38,
+      "requests": 36,
+      "detail_ok": 34,
       "detail_fail": 0,
-      "kept": 43,
-      "excluded": 7
+      "kept": 36,
+      "excluded": 3
     },
     {
       "org": "충청남도 홍성군청",
@@ -1101,10 +1104,10 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 34,
+          "matched": 35,
           "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
@@ -1112,7 +1115,7 @@
       "requests": 23,
       "detail_ok": 20,
       "detail_fail": 0,
-      "kept": 34,
+      "kept": 36,
       "excluded": 3
     },
     {
@@ -1122,18 +1125,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 46,
+          "matched": 44,
           "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 47,
-      "detail_ok": 44,
+      "requests": 46,
+      "detail_ok": 43,
       "detail_fail": 0,
-      "kept": 46,
+      "kept": 44,
       "excluded": 3
     },
     {
@@ -1142,20 +1145,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 51,
-          "excluded": 2,
+          "listed": 60,
+          "matched": 26,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 4
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 56,
-      "detail_ok": 53,
+      "requests": 30,
+      "detail_ok": 28,
       "detail_fail": 0,
-      "kept": 51,
-      "excluded": 2
+      "kept": 27,
+      "excluded": 4
     },
     {
       "org": "대구광역시 중구청",
@@ -1182,20 +1185,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 20,
-          "excluded": 14,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.dong.daegu.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.dong.daegu.kr', port=443) at 0x77d354a71b80>, 'Connection to eminwon.dong.daegu."
         }
       ],
-      "ok": true,
-      "requests": 12,
-      "detail_ok": 9,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 20,
-      "excluded": 14
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "대구광역시 서구청",
@@ -1203,20 +1204,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 30,
-          "excluded": 12,
+          "listed": 30,
+          "matched": 11,
+          "excluded": 3,
           "error": null,
           "newest": "",
-          "recheck": 5
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 17,
-      "detail_ok": 14,
+      "requests": 8,
+      "detail_ok": 7,
       "detail_fail": 0,
-      "kept": 30,
-      "excluded": 12
+      "kept": 12,
+      "excluded": 3
     },
     {
       "org": "대구광역시 남구청",
@@ -1224,20 +1225,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 16,
-          "excluded": 7,
+          "listed": 60,
+          "matched": 10,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 12,
-      "detail_ok": 9,
+      "requests": 9,
+      "detail_ok": 7,
       "detail_fail": 0,
-      "kept": 16,
-      "excluded": 7
+      "kept": 10,
+      "excluded": 4
     },
     {
       "org": "대구광역시 북구청",
@@ -1246,19 +1247,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 20,
-          "excluded": 1,
+          "matched": 17,
+          "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 4
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 18,
-      "detail_ok": 15,
+      "requests": 16,
+      "detail_ok": 12,
       "detail_fail": 0,
-      "kept": 20,
-      "excluded": 1
+      "kept": 17,
+      "excluded": 2
     },
     {
       "org": "대구광역시 수성구청",
@@ -1267,19 +1268,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 28,
-          "excluded": 6,
+          "matched": 30,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 26,
-      "detail_ok": 23,
+      "requests": 27,
+      "detail_ok": 24,
       "detail_fail": 0,
-      "kept": 29,
-      "excluded": 6
+      "kept": 30,
+      "excluded": 5
     },
     {
       "org": "대구광역시 달서구청",
@@ -1288,19 +1289,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 25,
-          "excluded": 14,
+          "matched": 19,
+          "excluded": 9,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 19,
-      "detail_ok": 13,
+      "requests": 14,
+      "detail_ok": 11,
       "detail_fail": 0,
-      "kept": 25,
-      "excluded": 14
+      "kept": 19,
+      "excluded": 9
     },
     {
       "org": "대구광역시 달성군청",
@@ -1312,7 +1313,7 @@
           "matched": 20,
           "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
@@ -1329,20 +1330,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 50,
-          "excluded": 14,
+          "listed": 60,
+          "matched": 36,
+          "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 4
+          "newest": "2026-12-15",
+          "recheck": 3
         }
       ],
       "ok": true,
-      "requests": 40,
-      "detail_ok": 37,
+      "requests": 28,
+      "detail_ok": 26,
       "detail_fail": 0,
-      "kept": 51,
-      "excluded": 14
+      "kept": 37,
+      "excluded": 6
     },
     {
       "org": "대전광역시 동구청",
@@ -1352,18 +1353,18 @@
           "board": "새올 고시공고",
           "listed": 90,
           "matched": 37,
-          "excluded": 18,
+          "excluded": 19,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 24,
-      "detail_ok": 21,
+      "requests": 22,
+      "detail_ok": 19,
       "detail_fail": 0,
       "kept": 37,
-      "excluded": 18
+      "excluded": 19
     },
     {
       "org": "대전광역시 중구청",
@@ -1372,19 +1373,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 28,
-          "excluded": 6,
+          "matched": 27,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 30,
-      "detail_ok": 27,
+      "requests": 29,
+      "detail_ok": 26,
       "detail_fail": 0,
-      "kept": 29,
-      "excluded": 6
+      "kept": 27,
+      "excluded": 4
     },
     {
       "org": "대전광역시 유성구청",
@@ -1392,18 +1393,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yuseong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yuseong.go.kr', port=443) at 0x7a463cca8350>, 'Connection to eminwon.yuseong.go."
+          "listed": 90,
+          "matched": 28,
+          "excluded": 11,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 23,
+      "detail_ok": 20,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 28,
+      "excluded": 11
     },
     {
       "org": "대전광역시 대덕구청",
@@ -1411,20 +1414,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 28,
-          "excluded": 13,
+          "listed": 60,
+          "matched": 18,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 22,
-      "detail_ok": 19,
+      "requests": 16,
+      "detail_ok": 14,
       "detail_fail": 0,
-      "kept": 28,
-      "excluded": 13
+      "kept": 18,
+      "excluded": 8
     },
     {
       "org": "강원특별자치도 원주시청",
@@ -1433,19 +1436,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 23,
-          "excluded": 5,
+          "matched": 22,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 28,
-      "detail_ok": 25,
+      "requests": 26,
+      "detail_ok": 22,
       "detail_fail": 0,
-      "kept": 26,
-      "excluded": 5
+      "kept": 25,
+      "excluded": 8
     },
     {
       "org": "강원특별자치도 강릉시청",
@@ -1454,19 +1457,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 36,
-          "excluded": 5,
+          "matched": 37,
+          "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 30,
+      "requests": 32,
       "detail_ok": 26,
       "detail_fail": 0,
-      "kept": 36,
-      "excluded": 5
+      "kept": 37,
+      "excluded": 6
     },
     {
       "org": "강원특별자치도 동해시청",
@@ -1474,20 +1477,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 26,
-          "excluded": 15,
+          "listed": 60,
+          "matched": 22,
+          "excluded": 11,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 17,
-      "detail_ok": 14,
+      "requests": 15,
+      "detail_ok": 13,
       "detail_fail": 0,
-      "kept": 26,
-      "excluded": 15
+      "kept": 22,
+      "excluded": 11
     },
     {
       "org": "강원특별자치도 태백시청",
@@ -1555,19 +1558,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 39,
-          "excluded": 10,
+          "matched": 37,
+          "excluded": 9,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 35,
-      "detail_ok": 32,
+      "requests": 34,
+      "detail_ok": 31,
       "detail_fail": 0,
-      "kept": 40,
-      "excluded": 10
+      "kept": 38,
+      "excluded": 9
     },
     {
       "org": "강원특별자치도 횡성군청",
@@ -1583,7 +1586,7 @@
         }
       ],
       "ok": true,
-      "requests": 14,
+      "requests": 11,
       "detail_ok": 10,
       "detail_fail": 0,
       "kept": 10,
@@ -1596,18 +1599,18 @@
         {
           "board": "누리집 게시판",
           "listed": 30,
-          "matched": 19,
-          "excluded": 6,
+          "matched": 18,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
       "requests": 7,
       "detail_ok": 4,
       "detail_fail": 0,
-      "kept": 19,
-      "excluded": 6
+      "kept": 18,
+      "excluded": 5
     },
     {
       "org": "강원특별자치도 평창군청",
@@ -1615,19 +1618,19 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 44,
+          "listed": 60,
+          "matched": 31,
           "excluded": 7,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 48,
-      "detail_ok": 41,
+      "requests": 35,
+      "detail_ok": 29,
       "detail_fail": 0,
-      "kept": 44,
+      "kept": 32,
       "excluded": 7
     },
     {
@@ -1636,20 +1639,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 51,
-          "excluded": 11,
+          "listed": 60,
+          "matched": 36,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 54,
-      "detail_ok": 38,
+      "requests": 34,
+      "detail_ok": 25,
       "detail_fail": 0,
-      "kept": 51,
-      "excluded": 11
+      "kept": 36,
+      "excluded": 8
     },
     {
       "org": "강원특별자치도 철원군청",
@@ -1657,17 +1660,18 @@
       "boards": [
         {
           "board": "누리집 게시판",
-          "listed": 0,
-          "matched": 0,
+          "listed": 8,
+          "matched": 8,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cwg.go.kr', port=443): Max retries exceeded with url: /www/selectBbsNttList.do?bbsNo=29&key=1662 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cwg.go.kr', port=443) at 0x74d56f980770>, 'Connection to www.cwg.go.kr timed out. (connect timeout="
+          "error": null,
+          "newest": "2026-12-10"
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 9,
+      "detail_ok": 8,
       "detail_fail": 0,
-      "kept": 0,
+      "kept": 8,
       "excluded": 0
     },
     {
@@ -1695,20 +1699,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 21,
-          "excluded": 4,
+          "listed": 60,
+          "matched": 12,
+          "excluded": 1,
           "error": null,
           "newest": "2026-12-14",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 21,
-      "detail_ok": 18,
+      "requests": 14,
+      "detail_ok": 12,
       "detail_fail": 0,
-      "kept": 21,
-      "excluded": 4
+      "kept": 12,
+      "excluded": 1
     },
     {
       "org": "강원특별자치도 인제군청",
@@ -1716,20 +1720,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 36,
-          "excluded": 14,
+          "listed": 60,
+          "matched": 29,
+          "excluded": 12,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 31,
-      "detail_ok": 28,
+      "requests": 24,
+      "detail_ok": 22,
       "detail_fail": 0,
-      "kept": 38,
-      "excluded": 14
+      "kept": 31,
+      "excluded": 12
     },
     {
       "org": "강원특별자치도 고성군청",
@@ -1737,19 +1741,19 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 15,
-          "excluded": 4,
+          "listed": 60,
+          "matched": 12,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 10,
-      "detail_ok": 7,
+      "requests": 7,
+      "detail_ok": 5,
       "detail_fail": 0,
-      "kept": 15,
-      "excluded": 4
+      "kept": 12,
+      "excluded": 3
     },
     {
       "org": "강원특별자치도 양양군청",
@@ -1757,15 +1761,15 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
+          "listed": 60,
           "matched": 7,
           "excluded": 5,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 5,
+      "requests": 4,
       "detail_ok": 2,
       "detail_fail": 0,
       "kept": 7,
@@ -1777,113 +1781,10 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 26,
-          "excluded": 12,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 18,
-      "detail_ok": 15,
-      "detail_fail": 0,
-      "kept": 26,
-      "excluded": 12
-    },
-    {
-      "org": "광주광역시 서구청",
-      "source_org": "광주광역시 서구청",
-      "boards": [
-        {
-          "board": "새올 채용공고",
-          "listed": 90,
-          "matched": 77,
-          "excluded": 2,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 60,
-      "detail_ok": 57,
-      "detail_fail": 0,
-      "kept": 77,
-      "excluded": 2
-    },
-    {
-      "org": "광주광역시 남구청",
-      "source_org": "광주광역시 남구청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 38,
-          "excluded": 17,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 23,
-      "detail_ok": 20,
-      "detail_fail": 0,
-      "kept": 38,
-      "excluded": 17
-    },
-    {
-      "org": "광주광역시 광산구청",
-      "source_org": "광주광역시 광산구청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gwangsan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gwangsan.go.kr', port=443) at 0x73a8c14c5e50>, 'Connection to eminwon.gwangsan."
-        }
-      ],
-      "ok": true,
-      "requests": 19,
-      "detail_ok": 16,
-      "detail_fail": 0,
-      "kept": 29,
-      "excluded": 6
-    },
-    {
-      "org": "경상북도 포항시청",
-      "source_org": "경상북도 포항시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 51,
-          "excluded": 6,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 53,
-      "detail_ok": 50,
-      "detail_fail": 0,
-      "kept": 51,
-      "excluded": 6
-    },
-    {
-      "org": "경상북도 경주시청",
-      "source_org": "경상북도 경주시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gyeongju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gyeongju.go.kr', port=443) at 0x793d22076fc0>, 'Connection to eminwon.gyeongju."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.donggu.gwangju.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.donggu.gwangju.kr', port=443) at 0x7a1e1f18a690>, 'Connection to eminwon.don"
         }
       ],
       "ok": false,
@@ -1894,6 +1795,105 @@
       "excluded": 0
     },
     {
+      "org": "광주광역시 서구청",
+      "source_org": "광주광역시 서구청",
+      "boards": [
+        {
+          "board": "새올 채용공고",
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.seogu.gwangju.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.seogu.gwangju.kr', port=443) at 0x7a1e1f18aed0>, 'Connection to eminwon.seogu"
+        }
+      ],
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
+      "detail_fail": 0,
+      "kept": 0,
+      "excluded": 0
+    },
+    {
+      "org": "광주광역시 남구청",
+      "source_org": "광주광역시 남구청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.namgu.gwangju.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.namgu.gwangju.kr', port=443) at 0x7a1e1f1895e0>, 'Connection to eminwon.namgu"
+        }
+      ],
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
+      "detail_fail": 0,
+      "kept": 0,
+      "excluded": 0
+    },
+    {
+      "org": "광주광역시 광산구청",
+      "source_org": "광주광역시 광산구청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gwangsan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gwangsan.go.kr', port=443) at 0x7a1e1f18bc20>, 'Connection to eminwon.gwangsan."
+        }
+      ],
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
+      "detail_fail": 0,
+      "kept": 0,
+      "excluded": 0
+    },
+    {
+      "org": "경상북도 포항시청",
+      "source_org": "경상북도 포항시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 42,
+          "excluded": 6,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 44,
+      "detail_ok": 41,
+      "detail_fail": 0,
+      "kept": 43,
+      "excluded": 6
+    },
+    {
+      "org": "경상북도 경주시청",
+      "source_org": "경상북도 경주시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 45,
+          "excluded": 6,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 45,
+      "detail_ok": 42,
+      "detail_fail": 0,
+      "kept": 45,
+      "excluded": 6
+    },
+    {
       "org": "경상북도 김천시청",
       "source_org": "경상북도 김천시청",
       "boards": [
@@ -1901,18 +1901,18 @@
           "board": "새올 고시공고",
           "listed": 90,
           "matched": 39,
-          "excluded": 15,
+          "excluded": 12,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 27,
-      "detail_ok": 24,
+      "requests": 29,
+      "detail_ok": 26,
       "detail_fail": 0,
       "kept": 39,
-      "excluded": 15
+      "excluded": 12
     },
     {
       "org": "경상북도 안동시청",
@@ -1921,19 +1921,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 34,
-          "excluded": 11,
+          "matched": 32,
+          "excluded": 9,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 31,
-      "detail_ok": 28,
+      "requests": 30,
+      "detail_ok": 27,
       "detail_fail": 0,
-      "kept": 35,
-      "excluded": 11
+      "kept": 33,
+      "excluded": 9
     },
     {
       "org": "경상북도 구미시청",
@@ -1944,7 +1944,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gumi.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gumi.go.kr', port=443) at 0x793d220506e0>, 'Connection to eminwon.gumi.go.kr timed "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gumi.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gumi.go.kr', port=443) at 0x7a31ad1474a0>, 'Connection to eminwon.gumi.go.kr timed "
         }
       ],
       "ok": false,
@@ -1960,20 +1960,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 49,
-          "excluded": 25,
+          "listed": 60,
+          "matched": 39,
+          "excluded": 15,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 27,
-      "detail_ok": 24,
+      "requests": 25,
+      "detail_ok": 23,
       "detail_fail": 0,
-      "kept": 50,
-      "excluded": 25
+      "kept": 40,
+      "excluded": 15
     },
     {
       "org": "경상북도 영천시청",
@@ -1982,18 +1982,18 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 51,
+          "matched": 43,
           "excluded": 9,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 47,
-      "detail_ok": 43,
+      "requests": 31,
+      "detail_ok": 28,
       "detail_fail": 0,
-      "kept": 51,
+      "kept": 44,
       "excluded": 9
     },
     {
@@ -2003,19 +2003,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 60,
-          "excluded": 1,
+          "matched": 61,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 63,
-      "detail_ok": 60,
+      "requests": 59,
+      "detail_ok": 56,
       "detail_fail": 0,
-      "kept": 60,
-      "excluded": 1
+      "kept": 61,
+      "excluded": 4
     },
     {
       "org": "경상북도 문경시청",
@@ -2024,19 +2024,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 63,
-          "excluded": 6,
+          "matched": 67,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 65,
-      "detail_ok": 62,
+      "requests": 70,
+      "detail_ok": 67,
       "detail_fail": 0,
-      "kept": 63,
-      "excluded": 6
+      "kept": 67,
+      "excluded": 5
     },
     {
       "org": "경상북도 경산시청",
@@ -2045,18 +2045,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 34,
+          "matched": 41,
           "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 42,
-      "detail_ok": 35,
+      "requests": 44,
+      "detail_ok": 41,
       "detail_fail": 0,
-      "kept": 34,
+      "kept": 42,
       "excluded": 3
     },
     {
@@ -2065,20 +2065,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 50,
-          "excluded": 13,
+          "listed": 30,
+          "matched": 12,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 3
         }
       ],
       "ok": true,
-      "requests": 40,
-      "detail_ok": 37,
+      "requests": 7,
+      "detail_ok": 6,
       "detail_fail": 0,
-      "kept": 50,
-      "excluded": 13
+      "kept": 12,
+      "excluded": 4
     },
     {
       "org": "경상북도 청송군청",
@@ -2089,7 +2089,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.cs.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.cs.go.kr', port=443) at 0x793d21f569f0>, 'Connection to eminwon.cs.go.kr timed out. ("
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.cs.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.cs.go.kr', port=443) at 0x7a31ad3ee630>, 'Connection to eminwon.cs.go.kr timed out. ("
         }
       ],
       "ok": false,
@@ -2105,20 +2105,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 43,
-          "excluded": 1,
+          "listed": 60,
+          "matched": 29,
+          "excluded": 0,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 45,
-      "detail_ok": 42,
+      "requests": 32,
+      "detail_ok": 30,
       "detail_fail": 0,
-      "kept": 43,
-      "excluded": 1
+      "kept": 29,
+      "excluded": 0
     },
     {
       "org": "경상북도 영덕군청",
@@ -2126,20 +2126,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 43,
-          "excluded": 4,
+          "listed": 60,
+          "matched": 33,
+          "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 44,
-      "detail_ok": 41,
+      "requests": 36,
+      "detail_ok": 34,
       "detail_fail": 0,
-      "kept": 44,
-      "excluded": 4
+      "kept": 34,
+      "excluded": 2
     },
     {
       "org": "경상북도 청도군청",
@@ -2167,20 +2167,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 59,
-          "excluded": 5,
+          "listed": 60,
+          "matched": 44,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 3
         }
       ],
       "ok": true,
-      "requests": 62,
-      "detail_ok": 52,
+      "requests": 32,
+      "detail_ok": 30,
       "detail_fail": 0,
-      "kept": 59,
-      "excluded": 5
+      "kept": 44,
+      "excluded": 3
     },
     {
       "org": "경상북도 성주군청",
@@ -2189,19 +2189,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 35,
-          "excluded": 3,
+          "matched": 45,
+          "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 39,
-      "detail_ok": 35,
+      "requests": 49,
+      "detail_ok": 46,
       "detail_fail": 0,
-      "kept": 35,
-      "excluded": 3
+      "kept": 45,
+      "excluded": 2
     },
     {
       "org": "경상북도 칠곡군청",
@@ -2209,19 +2209,19 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 33,
+          "listed": 60,
+          "matched": 28,
           "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 36,
-      "detail_ok": 31,
+      "requests": 28,
+      "detail_ok": 26,
       "detail_fail": 0,
-      "kept": 33,
+      "kept": 28,
       "excluded": 2
     },
     {
@@ -2230,19 +2230,19 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 53,
+          "listed": 60,
+          "matched": 34,
           "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 58,
-      "detail_ok": 55,
+      "requests": 38,
+      "detail_ok": 36,
       "detail_fail": 0,
-      "kept": 53,
+      "kept": 34,
       "excluded": 2
     },
     {
@@ -2251,20 +2251,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 38,
-          "excluded": 5,
+          "listed": 60,
+          "matched": 18,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 39,
-      "detail_ok": 36,
+      "requests": 19,
+      "detail_ok": 17,
       "detail_fail": 0,
-      "kept": 38,
-      "excluded": 5
+      "kept": 18,
+      "excluded": 4
     },
     {
       "org": "경상북도 울진군청",
@@ -2273,18 +2273,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 56,
+          "matched": 55,
           "excluded": 14,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 52,
-      "detail_ok": 49,
+      "requests": 51,
+      "detail_ok": 48,
       "detail_fail": 0,
-      "kept": 59,
+      "kept": 58,
       "excluded": 14
     },
     {
@@ -2317,12 +2317,12 @@
           "matched": 9,
           "excluded": 0,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 1,
-      "detail_ok": 0,
+      "requests": 4,
+      "detail_ok": 3,
       "detail_fail": 0,
       "kept": 9,
       "excluded": 0
@@ -2353,82 +2353,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 38,
+          "matched": 41,
           "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 16,
-      "detail_ok": 7,
+      "requests": 19,
+      "detail_ok": 9,
       "detail_fail": 2,
-      "kept": 38,
+      "kept": 41,
       "excluded": 8
-    },
-    {
-      "org": "경기도 부천시청",
-      "source_org": "경기도 부천시청",
-      "boards": [
-        {
-          "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 19,
-          "excluded": 6,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 10,
-      "detail_ok": 7,
-      "detail_fail": 0,
-      "kept": 19,
-      "excluded": 6
-    },
-    {
-      "org": "경기도 광명시청",
-      "source_org": "경기도 광명시청",
-      "boards": [
-        {
-          "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 40,
-          "excluded": 11,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 24,
-      "detail_ok": 20,
-      "detail_fail": 0,
-      "kept": 40,
-      "excluded": 11
-    },
-    {
-      "org": "경기도 평택시청",
-      "source_org": "경기도 평택시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 33,
-          "excluded": 1,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 32,
-      "detail_ok": 29,
-      "detail_fail": 0,
-      "kept": 33,
-      "excluded": 1
     },
     {
       "org": "경기도 부천시청",
@@ -2440,13 +2377,13 @@
           "matched": 20,
           "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 10,
-      "detail_ok": 7,
+      "requests": 14,
+      "detail_ok": 10,
       "detail_fail": 0,
       "kept": 20,
       "excluded": 6
@@ -2458,19 +2395,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 37,
-          "excluded": 11,
+          "matched": 36,
+          "excluded": 7,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
+      "requests": 25,
+      "detail_ok": 22,
       "detail_fail": 0,
-      "kept": 37,
-      "excluded": 11
+      "kept": 36,
+      "excluded": 7
     },
     {
       "org": "경기도 평택시청",
@@ -2479,19 +2416,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 36,
-          "excluded": 1,
+          "matched": 33,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
       "requests": 34,
-      "detail_ok": 31,
+      "detail_ok": 29,
       "detail_fail": 0,
-      "kept": 36,
-      "excluded": 1
+      "kept": 33,
+      "excluded": 3
     },
     {
       "org": "경기도 동두천시청",
@@ -2500,18 +2437,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 48,
+          "matched": 46,
           "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 36,
-      "detail_ok": 30,
+      "requests": 31,
+      "detail_ok": 26,
       "detail_fail": 0,
-      "kept": 49,
+      "kept": 46,
       "excluded": 2
     },
     {
@@ -2521,19 +2458,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 32,
-          "excluded": 16,
+          "matched": 28,
+          "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 16,
-      "detail_ok": 13,
+      "requests": 17,
+      "detail_ok": 14,
       "detail_fail": 0,
-      "kept": 32,
-      "excluded": 16
+      "kept": 28,
+      "excluded": 10
     },
     {
       "org": "경기도 고양시청",
@@ -2545,7 +2482,7 @@
           "matched": 14,
           "excluded": 12,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
@@ -2562,20 +2499,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 27,
-          "excluded": 13,
+          "listed": 30,
+          "matched": 8,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 4
+          "newest": "2026-12-15",
+          "recheck": 2
         }
       ],
       "ok": true,
-      "requests": 19,
-      "detail_ok": 16,
+      "requests": 7,
+      "detail_ok": 6,
       "detail_fail": 0,
-      "kept": 27,
-      "excluded": 13
+      "kept": 8,
+      "excluded": 3
     },
     {
       "org": "경기도 구리시청",
@@ -2584,281 +2521,10 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 19,
-          "excluded": 10,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 18,
-      "detail_ok": 13,
-      "detail_fail": 0,
-      "kept": 19,
-      "excluded": 10
-    },
-    {
-      "org": "경기도 남양주시청",
-      "source_org": "경기도 남양주시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 15,
-          "excluded": 2,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 20,
-      "detail_ok": 9,
-      "detail_fail": 4,
-      "kept": 15,
-      "excluded": 2
-    },
-    {
-      "org": "경기도 오산시청",
-      "source_org": "경기도 오산시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 38,
-          "excluded": 20,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 31,
-      "detail_ok": 19,
-      "detail_fail": 2,
-      "kept": 38,
-      "excluded": 20
-    },
-    {
-      "org": "경기도 시흥시청",
-      "source_org": "경기도 시흥시청",
-      "boards": [
-        {
-          "board": "누리집 게시판",
-          "listed": 40,
-          "matched": 38,
-          "excluded": 1,
-          "error": null,
-          "newest": ""
-        }
-      ],
-      "ok": true,
-      "requests": 28,
-      "detail_ok": 26,
-      "detail_fail": 0,
-      "kept": 38,
-      "excluded": 1
-    },
-    {
-      "org": "경기도 군포시청",
-      "source_org": "경기도 군포시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 26,
-          "excluded": 8,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 26,
-      "detail_ok": 16,
-      "detail_fail": 0,
-      "kept": 26,
-      "excluded": 8
-    },
-    {
-      "org": "경기도 의왕시청",
-      "source_org": "경기도 의왕시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 22,
-          "excluded": 6,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
-      "detail_fail": 0,
-      "kept": 22,
-      "excluded": 6
-    },
-    {
-      "org": "경기도 하남시청",
-      "source_org": "경기도 하남시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 33,
-          "excluded": 11,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 29,
-      "detail_ok": 26,
-      "detail_fail": 0,
-      "kept": 34,
-      "excluded": 11
-    },
-    {
-      "org": "경기도 용인시청",
-      "source_org": "경기도 용인시청",
-      "boards": [
-        {
-          "board": "누리집 게시판",
-          "listed": 30,
-          "matched": 28,
-          "excluded": 1,
-          "error": null,
-          "newest": ""
-        }
-      ],
-      "ok": true,
-      "requests": 23,
-      "detail_ok": 22,
-      "detail_fail": 0,
-      "kept": 28,
-      "excluded": 1
-    },
-    {
-      "org": "경기도 파주시청",
-      "source_org": "경기도 파주시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 54,
-          "excluded": 8,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 33,
-      "detail_ok": 25,
-      "detail_fail": 0,
-      "kept": 54,
-      "excluded": 8
-    },
-    {
-      "org": "경기도 이천시청",
-      "source_org": "경기도 이천시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 32,
-          "excluded": 9,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 30,
-      "detail_ok": 27,
-      "detail_fail": 0,
-      "kept": 33,
-      "excluded": 9
-    },
-    {
-      "org": "경기도 안성시청",
-      "source_org": "경기도 안성시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 45,
-          "excluded": 17,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 21,
-      "detail_ok": 18,
-      "detail_fail": 0,
-      "kept": 45,
-      "excluded": 17
-    },
-    {
-      "org": "경기도 김포시청",
-      "source_org": "경기도 김포시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 22,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 17,
-      "detail_ok": 14,
-      "detail_fail": 0,
-      "kept": 22,
-      "excluded": 5
-    },
-    {
-      "org": "경기도 화성시청",
-      "source_org": "경기도 화성시청",
-      "boards": [
-        {
-          "board": "새올 채용·일반공고",
-          "listed": 90,
           "matched": 17,
-          "excluded": 5,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
-        }
-      ],
-      "ok": true,
-      "requests": 17,
-      "detail_ok": 12,
-      "detail_fail": 0,
-      "kept": 17,
-      "excluded": 5
-    },
-    {
-      "org": "경기도 광주시청",
-      "source_org": "경기도 광주시청",
-      "boards": [
-        {
-          "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 14,
-          "excluded": 4,
-          "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
@@ -2866,19 +2532,19 @@
       "requests": 16,
       "detail_ok": 13,
       "detail_fail": 0,
-      "kept": 14,
-      "excluded": 4
+      "kept": 17,
+      "excluded": 8
     },
     {
-      "org": "경기도 양주시청",
-      "source_org": "경기도 양주시청",
+      "org": "경기도 남양주시청",
+      "source_org": "경기도 남양주시청",
       "boards": [
         {
-          "board": "새올 고시공고",
+          "board": "새올 채용·일반공고",
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yangju.go.kr', port=443) at 0x7b46c891d670>, 'Connection to eminwon.yangju.go.kr "
+          "error": "SSLError: HTTPSConnectionPool(host='eminwon.nyj.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
         }
       ],
       "ok": false,
@@ -2889,25 +2555,296 @@
       "excluded": 0
     },
     {
+      "org": "경기도 오산시청",
+      "source_org": "경기도 오산시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 40,
+          "excluded": 19,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 34,
+      "detail_ok": 20,
+      "detail_fail": 3,
+      "kept": 40,
+      "excluded": 19
+    },
+    {
+      "org": "경기도 시흥시청",
+      "source_org": "경기도 시흥시청",
+      "boards": [
+        {
+          "board": "누리집 게시판",
+          "listed": 40,
+          "matched": 37,
+          "excluded": 1,
+          "error": null,
+          "newest": ""
+        }
+      ],
+      "ok": true,
+      "requests": 25,
+      "detail_ok": 23,
+      "detail_fail": 0,
+      "kept": 37,
+      "excluded": 1
+    },
+    {
+      "org": "경기도 군포시청",
+      "source_org": "경기도 군포시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 60,
+          "matched": 17,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 16,
+      "detail_ok": 11,
+      "detail_fail": 0,
+      "kept": 17,
+      "excluded": 7
+    },
+    {
+      "org": "경기도 의왕시청",
+      "source_org": "경기도 의왕시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 60,
+          "matched": 14,
+          "excluded": 3,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 16,
+      "detail_ok": 14,
+      "detail_fail": 0,
+      "kept": 14,
+      "excluded": 3
+    },
+    {
+      "org": "경기도 하남시청",
+      "source_org": "경기도 하남시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 32,
+          "excluded": 10,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 29,
+      "detail_ok": 26,
+      "detail_fail": 0,
+      "kept": 33,
+      "excluded": 10
+    },
+    {
+      "org": "경기도 용인시청",
+      "source_org": "경기도 용인시청",
+      "boards": [
+        {
+          "board": "누리집 게시판",
+          "listed": 30,
+          "matched": 28,
+          "excluded": 2,
+          "error": null,
+          "newest": ""
+        }
+      ],
+      "ok": true,
+      "requests": 22,
+      "detail_ok": 21,
+      "detail_fail": 0,
+      "kept": 28,
+      "excluded": 2
+    },
+    {
+      "org": "경기도 파주시청",
+      "source_org": "경기도 파주시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 56,
+          "excluded": 8,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 34,
+      "detail_ok": 22,
+      "detail_fail": 1,
+      "kept": 56,
+      "excluded": 8
+    },
+    {
+      "org": "경기도 이천시청",
+      "source_org": "경기도 이천시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 36,
+          "excluded": 8,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 32,
+      "detail_ok": 29,
+      "detail_fail": 0,
+      "kept": 37,
+      "excluded": 8
+    },
+    {
+      "org": "경기도 안성시청",
+      "source_org": "경기도 안성시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 49,
+          "excluded": 16,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 20,
+      "detail_ok": 17,
+      "detail_fail": 0,
+      "kept": 49,
+      "excluded": 16
+    },
+    {
+      "org": "경기도 김포시청",
+      "source_org": "경기도 김포시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 23,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 17,
+      "detail_ok": 14,
+      "detail_fail": 0,
+      "kept": 23,
+      "excluded": 7
+    },
+    {
+      "org": "경기도 화성시청",
+      "source_org": "경기도 화성시청",
+      "boards": [
+        {
+          "board": "새올 채용·일반공고",
+          "listed": 90,
+          "matched": 11,
+          "excluded": 4,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 15,
+      "detail_ok": 10,
+      "detail_fail": 0,
+      "kept": 12,
+      "excluded": 4
+    },
+    {
+      "org": "경기도 광주시청",
+      "source_org": "경기도 광주시청",
+      "boards": [
+        {
+          "board": "새올 고시공고",
+          "listed": 90,
+          "matched": 17,
+          "excluded": 2,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 20,
+      "detail_ok": 17,
+      "detail_fail": 0,
+      "kept": 17,
+      "excluded": 2
+    },
+    {
+      "org": "경기도 양주시청",
+      "source_org": "경기도 양주시청",
+      "boards": [
+        {
+          "board": "새올 고시공고",
+          "listed": 90,
+          "matched": 23,
+          "excluded": 1,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
+        }
+      ],
+      "ok": true,
+      "requests": 39,
+      "detail_ok": 14,
+      "detail_fail": 10,
+      "kept": 23,
+      "excluded": 1
+    },
+    {
       "org": "경기도 포천시청",
       "source_org": "경기도 포천시청",
       "boards": [
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 12,
-          "excluded": 3,
+          "matched": 10,
+          "excluded": 2,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 14,
-      "detail_ok": 11,
+      "requests": 13,
+      "detail_ok": 10,
       "detail_fail": 0,
-      "kept": 13,
-      "excluded": 3
+      "kept": 11,
+      "excluded": 2
     },
     {
       "org": "경기도 여주시청",
@@ -2918,7 +2855,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeoju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeoju.go.kr', port=443) at 0x7b46c8255280>, 'Connection to eminwon.yeoju.go.kr tim"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeoju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeoju.go.kr', port=443) at 0x750c30d768a0>, 'Connection to eminwon.yeoju.go.kr tim"
         }
       ],
       "ok": false,
@@ -2934,20 +2871,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 49,
-          "excluded": 4,
+          "listed": 60,
+          "matched": 32,
+          "excluded": 1,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 4
+          "newest": "2026-12-15",
+          "recheck": 1
         }
       ],
       "ok": true,
-      "requests": 43,
-      "detail_ok": 40,
+      "requests": 26,
+      "detail_ok": 24,
       "detail_fail": 0,
-      "kept": 49,
-      "excluded": 4
+      "kept": 32,
+      "excluded": 1
     },
     {
       "org": "경기도 가평군청",
@@ -2955,20 +2892,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 32,
-          "excluded": 5,
+          "listed": 60,
+          "matched": 23,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 29,
-      "detail_ok": 26,
+      "requests": 21,
+      "detail_ok": 19,
       "detail_fail": 0,
-      "kept": 32,
-      "excluded": 5
+      "kept": 23,
+      "excluded": 4
     },
     {
       "org": "경기도 양평군청",
@@ -2977,18 +2914,18 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 39,
+          "matched": 44,
           "excluded": 5,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 34,
-      "detail_ok": 31,
+      "requests": 35,
+      "detail_ok": 32,
       "detail_fail": 0,
-      "kept": 39,
+      "kept": 44,
       "excluded": 5
     },
     {
@@ -2998,19 +2935,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 35,
-          "excluded": 12,
+          "matched": 30,
+          "excluded": 11,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 21,
+      "requests": 20,
       "detail_ok": 17,
       "detail_fail": 0,
-      "kept": 36,
-      "excluded": 12
+      "kept": 30,
+      "excluded": 11
     },
     {
       "org": "진주시청",
@@ -3021,7 +2958,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jinju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jinju.go.kr', port=443) at 0x7edef98d36b0>, 'Connection to eminwon.jinju.go.kr tim"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jinju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jinju.go.kr', port=443) at 0x7cc5c9cbec90>, 'Connection to eminwon.jinju.go.kr tim"
         }
       ],
       "ok": false,
@@ -3037,20 +2974,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 33,
-          "excluded": 15,
+          "listed": 60,
+          "matched": 22,
+          "excluded": 10,
           "error": null,
           "newest": "2026-12-14",
-          "recheck": 4
+          "recheck": 2
         }
       ],
       "ok": true,
-      "requests": 25,
-      "detail_ok": 22,
+      "requests": 15,
+      "detail_ok": 13,
       "detail_fail": 0,
-      "kept": 34,
-      "excluded": 15
+      "kept": 22,
+      "excluded": 10
     },
     {
       "org": "사천시청",
@@ -3078,19 +3015,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 38,
-          "excluded": 9,
+          "matched": 36,
+          "excluded": 11,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 26,
-      "detail_ok": 12,
-      "detail_fail": 5,
-      "kept": 38,
-      "excluded": 9
+      "requests": 18,
+      "detail_ok": 15,
+      "detail_fail": 0,
+      "kept": 36,
+      "excluded": 11
     },
     {
       "org": "밀양시청",
@@ -3101,7 +3038,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.miryang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.miryang.go.kr', port=443) at 0x7edef97e7bf0>, 'Connection to eminwon.miryang.go."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.miryang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.miryang.go.kr', port=443) at 0x7cc5c9e65eb0>, 'Connection to eminwon.miryang.go."
         }
       ],
       "ok": false,
@@ -3118,19 +3055,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 37,
-          "excluded": 7,
+          "matched": 34,
+          "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 21,
-      "detail_ok": 18,
+      "requests": 16,
+      "detail_ok": 13,
       "detail_fail": 0,
-      "kept": 38,
-      "excluded": 7
+      "kept": 35,
+      "excluded": 6
     },
     {
       "org": "양산시청",
@@ -3138,17 +3075,19 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangsan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yangsan.go.kr', port=443) at 0x7edef97e7ef0>, 'Connection to eminwon.yangsan.go."
+          "listed": 90,
+          "matched": 28,
+          "excluded": 7,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 28,
-      "detail_ok": 18,
-      "detail_fail": 3,
-      "kept": 29,
+      "requests": 24,
+      "detail_ok": 20,
+      "detail_fail": 0,
+      "kept": 28,
       "excluded": 7
     },
     {
@@ -3160,7 +3099,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.uiryeong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.uiryeong.go.kr', port=443) at 0x7edef96630e0>, 'Connection to eminwon.uiryeong."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.uiryeong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.uiryeong.go.kr', port=443) at 0x7cc5c9e01070>, 'Connection to eminwon.uiryeong."
         }
       ],
       "ok": false,
@@ -3177,18 +3116,18 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 51,
+          "matched": 54,
           "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 37,
-      "detail_ok": 34,
+      "requests": 31,
+      "detail_ok": 28,
       "detail_fail": 0,
-      "kept": 51,
+      "kept": 54,
       "excluded": 4
     },
     {
@@ -3198,19 +3137,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 57,
-          "excluded": 6,
+          "matched": 53,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 55,
-      "detail_ok": 38,
+      "requests": 40,
+      "detail_ok": 37,
       "detail_fail": 0,
-      "kept": 57,
-      "excluded": 6
+      "kept": 53,
+      "excluded": 4
     },
     {
       "org": "고성군청",
@@ -3219,19 +3158,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 59,
-          "excluded": 5,
+          "matched": 55,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 51,
-      "detail_ok": 48,
+      "requests": 43,
+      "detail_ok": 40,
       "detail_fail": 0,
-      "kept": 61,
-      "excluded": 5
+      "kept": 56,
+      "excluded": 4
     },
     {
       "org": "남해군청",
@@ -3240,19 +3179,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 65,
-          "excluded": 6,
+          "matched": 67,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 52,
-      "detail_ok": 39,
-      "detail_fail": 1,
-      "kept": 66,
-      "excluded": 6
+      "requests": 43,
+      "detail_ok": 40,
+      "detail_fail": 0,
+      "kept": 68,
+      "excluded": 5
     },
     {
       "org": "하동군청",
@@ -3262,18 +3201,18 @@
           "board": "새올 채용·일반공고",
           "listed": 90,
           "matched": 54,
-          "excluded": 8,
+          "excluded": 7,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 50,
-      "detail_ok": 47,
+      "requests": 49,
+      "detail_ok": 46,
       "detail_fail": 0,
       "kept": 54,
-      "excluded": 8
+      "excluded": 7
     },
     {
       "org": "산청군청",
@@ -3281,20 +3220,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 57,
-          "excluded": 6,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.sancheong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.sancheong.go.kr', port=443) at 0x7cc5c9c58b60>, 'Connection to eminwon.sancheo"
         }
       ],
-      "ok": true,
-      "requests": 55,
-      "detail_ok": 52,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 58,
-      "excluded": 6
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "함양군청",
@@ -3321,20 +3258,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 53,
-          "excluded": 5,
+          "listed": 60,
+          "matched": 38,
+          "excluded": 1,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 3
         }
       ],
       "ok": true,
-      "requests": 56,
-      "detail_ok": 53,
+      "requests": 41,
+      "detail_ok": 39,
       "detail_fail": 0,
-      "kept": 54,
-      "excluded": 5
+      "kept": 38,
+      "excluded": 1
     },
     {
       "org": "합천군청",
@@ -3342,20 +3279,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 35,
-          "excluded": 7,
+          "listed": 60,
+          "matched": 27,
+          "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 41,
-      "detail_ok": 32,
-      "detail_fail": 1,
-      "kept": 35,
-      "excluded": 7
+      "requests": 27,
+      "detail_ok": 25,
+      "detail_fail": 0,
+      "kept": 27,
+      "excluded": 6
     },
     {
       "org": "인천광역시 제물포구청",
@@ -3364,7 +3301,7 @@
         {
           "board": "누리집 게시판",
           "listed": 30,
-          "matched": 15,
+          "matched": 18,
           "excluded": 5,
           "error": null,
           "newest": ""
@@ -3374,7 +3311,7 @@
       "requests": 8,
       "detail_ok": 7,
       "detail_fail": 0,
-      "kept": 15,
+      "kept": 18,
       "excluded": 5
     },
     {
@@ -3383,20 +3320,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 33,
-          "excluded": 10,
+          "listed": 60,
+          "matched": 24,
+          "excluded": 6,
           "error": null,
           "newest": "2026-12-14",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 18,
-      "detail_ok": 15,
+      "requests": 14,
+      "detail_ok": 12,
       "detail_fail": 0,
-      "kept": 33,
-      "excluded": 10
+      "kept": 24,
+      "excluded": 6
     },
     {
       "org": "인천광역시 미추홀구청",
@@ -3406,18 +3343,18 @@
           "board": "새올 채용·일반공고",
           "listed": 90,
           "matched": 25,
-          "excluded": 9,
+          "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 20,
-      "detail_ok": 10,
-      "detail_fail": 2,
+      "requests": 15,
+      "detail_ok": 12,
+      "detail_fail": 0,
       "kept": 25,
-      "excluded": 9
+      "excluded": 10
     },
     {
       "org": "인천광역시 연수구청",
@@ -3468,7 +3405,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.icbp.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.icbp.go.kr', port=443) at 0x7fc9106582f0>, 'Connection to eminwon.icbp.go.kr timed "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.icbp.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.icbp.go.kr', port=443) at 0x74f706da7680>, 'Connection to eminwon.icbp.go.kr timed "
         }
       ],
       "ok": false,
@@ -3487,7 +3424,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gyeyang.go.kr', port=443): Max retries exceeded with url: /open_content/main/open_info/admin/job.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gyeyang.go.kr', port=443) at 0x7fc91066ba10>, 'Connection to www.gyeyang.go.kr timed out. (conn"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gyeyang.go.kr', port=443): Max retries exceeded with url: /open_content/main/open_info/admin/job.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gyeyang.go.kr', port=443) at 0x74f707477bc0>, 'Connection to www.gyeyang.go.kr timed out. (conn"
         }
       ],
       "ok": false,
@@ -3503,18 +3440,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "SSLError: HTTPSConnectionPool(host='eminwon.seo.incheon.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+          "listed": 90,
+          "matched": 24,
+          "excluded": 10,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 15,
+      "detail_ok": 12,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 24,
+      "excluded": 10
     },
     {
       "org": "인천광역시 검단구청",
@@ -3522,20 +3461,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 39,
-          "excluded": 16,
+          "listed": 60,
+          "matched": 23,
+          "excluded": 11,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
+      "requests": 10,
+      "detail_ok": 8,
       "detail_fail": 0,
-      "kept": 40,
-      "excluded": 16
+      "kept": 24,
+      "excluded": 11
     },
     {
       "org": "인천광역시 강화군청",
@@ -3563,20 +3502,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 56,
-          "excluded": 6,
+          "listed": 60,
+          "matched": 35,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 49,
-      "detail_ok": 46,
+      "requests": 31,
+      "detail_ok": 29,
       "detail_fail": 0,
-      "kept": 56,
-      "excluded": 6
+      "kept": 35,
+      "excluded": 5
     },
     {
       "org": "제주시청",
@@ -3585,19 +3524,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 53,
-          "excluded": 6,
+          "matched": 37,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 55,
-      "detail_ok": 52,
+      "requests": 39,
+      "detail_ok": 36,
       "detail_fail": 0,
-      "kept": 54,
-      "excluded": 6
+      "kept": 39,
+      "excluded": 8
     },
     {
       "org": "서귀포시청",
@@ -3606,19 +3545,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 61,
-          "excluded": 1,
+          "matched": 59,
+          "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 1
+          "newest": "2026-12-15",
+          "recheck": 3
         }
       ],
       "ok": true,
-      "requests": 87,
-      "detail_ok": 60,
+      "requests": 82,
+      "detail_ok": 59,
       "detail_fail": 0,
-      "kept": 61,
-      "excluded": 1
+      "kept": 62,
+      "excluded": 6
     },
     {
       "org": "전북특별자치도 전주시청",
@@ -3629,7 +3568,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "SSLError: HTTPSConnectionPool(host='eminwon.jeonju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+          "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.jeonju.go.kr', port=443): Read timed out. (read timeout=60)"
         }
       ],
       "ok": false,
@@ -3646,19 +3585,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 51,
-          "excluded": 21,
+          "matched": 49,
+          "excluded": 19,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 34,
-      "detail_ok": 31,
+      "requests": 32,
+      "detail_ok": 29,
       "detail_fail": 0,
-      "kept": 51,
-      "excluded": 21
+      "kept": 49,
+      "excluded": 19
     },
     {
       "org": "전북특별자치도 익산시청",
@@ -3667,19 +3606,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 47,
-          "excluded": 11,
+          "matched": 52,
+          "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 1
+          "newest": "2026-12-15",
+          "recheck": 3
         }
       ],
       "ok": true,
-      "requests": 41,
-      "detail_ok": 36,
-      "detail_fail": 0,
-      "kept": 47,
-      "excluded": 11
+      "requests": 59,
+      "detail_ok": 43,
+      "detail_fail": 1,
+      "kept": 52,
+      "excluded": 10
     },
     {
       "org": "전북특별자치도 정읍시청",
@@ -3688,19 +3627,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 53,
-          "excluded": 9,
+          "matched": 56,
+          "excluded": 13,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 35,
-      "detail_ok": 31,
-      "detail_fail": 0,
-      "kept": 53,
-      "excluded": 9
+      "requests": 41,
+      "detail_ok": 28,
+      "detail_fail": 1,
+      "kept": 56,
+      "excluded": 13
     },
     {
       "org": "전북특별자치도 남원시청",
@@ -3711,7 +3650,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.namwon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.namwon.go.kr', port=443) at 0x70d7a4949ca0>, 'Connection to eminwon.namwon.go.kr "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.namwon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.namwon.go.kr', port=443) at 0x72dafb92a720>, 'Connection to eminwon.namwon.go.kr "
         }
       ],
       "ok": false,
@@ -3728,18 +3667,18 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 39,
+          "matched": 44,
           "excluded": 21,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 25,
-      "detail_ok": 22,
+      "requests": 30,
+      "detail_ok": 27,
       "detail_fail": 0,
-      "kept": 39,
+      "kept": 44,
       "excluded": 21
     },
     {
@@ -3749,19 +3688,19 @@
         {
           "board": "새올 고시공고",
           "listed": 90,
-          "matched": 34,
-          "excluded": 11,
+          "matched": 31,
+          "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 32,
-      "detail_ok": 29,
-      "detail_fail": 0,
-      "kept": 35,
-      "excluded": 11
+      "requests": 33,
+      "detail_ok": 25,
+      "detail_fail": 1,
+      "kept": 31,
+      "excluded": 10
     },
     {
       "org": "전북특별자치도 진안군청",
@@ -3789,18 +3728,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 24,
+          "listed": 60,
+          "matched": 23,
           "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 26,
-      "detail_ok": 23,
-      "detail_fail": 0,
+      "requests": 30,
+      "detail_ok": 22,
+      "detail_fail": 1,
       "kept": 25,
       "excluded": 6
     },
@@ -3810,20 +3749,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 35,
-          "excluded": 10,
+          "listed": 60,
+          "matched": 23,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 31,
-      "detail_ok": 28,
+      "requests": 25,
+      "detail_ok": 23,
       "detail_fail": 0,
-      "kept": 35,
-      "excluded": 10
+      "kept": 23,
+      "excluded": 4
     },
     {
       "org": "전북특별자치도 임실군청",
@@ -3831,20 +3770,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 41,
-          "excluded": 11,
+          "listed": 60,
+          "matched": 29,
+          "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 36,
-      "detail_ok": 33,
+      "requests": 26,
+      "detail_ok": 23,
       "detail_fail": 0,
-      "kept": 43,
-      "excluded": 11
+      "kept": 32,
+      "excluded": 10
     },
     {
       "org": "전북특별자치도 순창군청",
@@ -3852,19 +3791,19 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 35,
-          "excluded": 5,
+          "listed": 60,
+          "matched": 31,
+          "excluded": 7,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 33,
-      "detail_ok": 30,
+      "requests": 26,
+      "detail_ok": 24,
       "detail_fail": 0,
-      "kept": 35,
-      "excluded": 5
+      "kept": 31,
+      "excluded": 7
     },
     {
       "org": "전북특별자치도 고창군청",
@@ -3872,20 +3811,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 26,
-          "excluded": 13,
+          "listed": 60,
+          "matched": 16,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 18,
-      "detail_ok": 15,
+      "requests": 15,
+      "detail_ok": 13,
       "detail_fail": 0,
-      "kept": 26,
-      "excluded": 13
+      "kept": 16,
+      "excluded": 5
     },
     {
       "org": "전북특별자치도 부안군청",
@@ -3896,7 +3835,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.buan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.buan.go.kr', port=443) at 0x70d7a4924260>, 'Connection to eminwon.buan.go.kr timed "
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.buan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.buan.go.kr', port=443) at 0x72dafb342150>, 'Connection to eminwon.buan.go.kr timed "
         }
       ],
       "ok": false,
@@ -3912,20 +3851,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 28,
-          "excluded": 4,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.mokpo.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.mokpo.go.kr', port=443) at 0x7eebca932990>, 'Connection to eminwon.mokpo.go.kr tim"
         }
       ],
-      "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 31,
-      "excluded": 4
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 여수시청",
@@ -3933,20 +3870,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 37,
-          "excluded": 6,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeosu.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeosu.go.kr', port=443) at 0x7eebca932b70>, 'Connection to eminwon.yeosu.go.kr tim"
         }
       ],
-      "ok": true,
-      "requests": 24,
-      "detail_ok": 21,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 37,
-      "excluded": 6
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 순천시청",
@@ -3957,7 +3892,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.suncheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.suncheon.go.kr', port=443) at 0x7b3667f212b0>, 'Connection to eminwon.suncheon."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.suncheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.suncheon.go.kr', port=443) at 0x7eebca933200>, 'Connection to eminwon.suncheon."
         }
       ],
       "ok": false,
@@ -3973,20 +3908,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 50,
-          "excluded": 16,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.naju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.naju.go.kr', port=443) at 0x7eebca933bc0>, 'Connection to eminwon.naju.go.kr timed "
         }
       ],
-      "ok": true,
-      "requests": 37,
-      "detail_ok": 30,
-      "detail_fail": 1,
-      "kept": 50,
-      "excluded": 16
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
+      "detail_fail": 0,
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 광양시청",
@@ -3994,19 +3927,18 @@
       "boards": [
         {
           "board": "누리집 게시판",
-          "listed": 30,
-          "matched": 14,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-14"
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='gwangyang.go.kr', port=443): Max retries exceeded with url: /saeol/gosi.es?mid=a10909020000&act=list&type_code=02,04 (Caused by ConnectTimeoutError(<HTTPSConnection(host='gwangyang.go.kr', port=443) at 0x7eebca9355e0>, 'Connection to gwangyang.go.kr timed ou"
         }
       ],
-      "ok": true,
-      "requests": 8,
-      "detail_ok": 5,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 14,
-      "excluded": 5
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 담양군청",
@@ -4017,7 +3949,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.damyang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.damyang.jeonnam.kr', port=443) at 0x7b366814dac0>, 'Connection to eminwon.d"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.damyang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.damyang.jeonnam.kr', port=443) at 0x7eebca932cc0>, 'Connection to eminwon.d"
         }
       ],
       "ok": false,
@@ -4033,20 +3965,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 51,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gokseong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gokseong.go.kr', port=443) at 0x7eebca932720>, 'Connection to eminwon.gokseong."
         }
       ],
-      "ok": true,
-      "requests": 53,
-      "detail_ok": 50,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 52,
-      "excluded": 5
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 구례군청",
@@ -4073,20 +4003,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 23,
-          "excluded": 8,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.goheung.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.goheung.go.kr', port=443) at 0x7eebca9375f0>, 'Connection to eminwon.goheung.go."
         }
       ],
-      "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 24,
-      "excluded": 8
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 보성군청",
@@ -4094,20 +4022,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 37,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.boseong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.boseong.go.kr', port=443) at 0x7eebca932e40>, 'Connection to eminwon.boseong.go."
         }
       ],
-      "ok": true,
-      "requests": 38,
-      "detail_ok": 35,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 38,
-      "excluded": 5
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 화순군청",
@@ -4115,20 +4041,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 39,
-          "excluded": 9,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.hwasun.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.hwasun.go.kr', port=443) at 0x7eebca933a40>, 'Connection to eminwon.hwasun.go.kr "
         }
       ],
-      "ok": true,
-      "requests": 11,
-      "detail_ok": 8,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 39,
-      "excluded": 9
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 장흥군청",
@@ -4136,20 +4060,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 62,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jangheung.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jangheung.go.kr', port=443) at 0x7eebca936ea0>, 'Connection to eminwon.jangheu"
         }
       ],
-      "ok": true,
-      "requests": 46,
-      "detail_ok": 43,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 62,
-      "excluded": 5
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 강진군청",
@@ -4160,7 +4082,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gangjin.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gangjin.go.kr', port=443) at 0x7b3667c2f470>, 'Connection to eminwon.gangjin.go."
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gangjin.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.gangjin.go.kr', port=443) at 0x7eebca937b30>, 'Connection to eminwon.gangjin.go."
         }
       ],
       "ok": false,
@@ -4176,20 +4098,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 15,
-          "matched": 5,
-          "excluded": 2,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 2
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.haenam.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.haenam.go.kr', port=443) at 0x7eebca936b10>, 'Connection to eminwon.haenam.go.kr "
         }
       ],
-      "ok": true,
-      "requests": 7,
-      "detail_ok": 6,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 6,
-      "excluded": 2
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 영암군청",
@@ -4200,15 +4120,15 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "SSLError: HTTPSConnectionPool(host='eminwon.yeongam.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeongam.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeongam.go.kr', port=443) at 0x7eebca937500>, 'Connection to eminwon.yeongam.go."
         }
       ],
       "ok": false,
-      "requests": 4,
+      "requests": 2,
       "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 55,
-      "excluded": 15
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 무안군청",
@@ -4216,20 +4136,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 34,
-          "excluded": 7,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.muan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.muan.go.kr', port=443) at 0x7eebca933110>, 'Connection to eminwon.muan.go.kr timed "
         }
       ],
-      "ok": true,
-      "requests": 36,
-      "detail_ok": 33,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 35,
-      "excluded": 7
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 함평군청",
@@ -4237,20 +4155,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 36,
-          "excluded": 7,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.hampyeong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.hampyeong.go.kr', port=443) at 0x7eebca933410>, 'Connection to eminwon.hampyeo"
         }
       ],
-      "ok": true,
-      "requests": 37,
-      "detail_ok": 34,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 36,
-      "excluded": 7
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 영광군청",
@@ -4261,7 +4177,7 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeonggwang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeonggwang.jeonnam.kr', port=443) at 0x7b3668142630>, 'Connection to emi"
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeonggwang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yeonggwang.jeonnam.kr', port=443) at 0x7eebca9334a0>, 'Connection to emi"
         }
       ],
       "ok": false,
@@ -4277,20 +4193,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 23,
-          "excluded": 3,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jangseong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jangseong.go.kr', port=443) at 0x7eebcb0a5970>, 'Connection to eminwon.jangseo"
         }
       ],
-      "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 23,
-      "excluded": 3
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 완도군청",
@@ -4301,12 +4215,11 @@
           "listed": 0,
           "matched": 0,
           "excluded": 0,
-          "error": null,
-          "newest": ""
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.wando.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.wando.go.kr', port=443) at 0x7eebca937650>, 'Connection to eminwon.wando.go.kr tim"
         }
       ],
-      "ok": true,
-      "requests": 1,
+      "ok": false,
+      "requests": 2,
       "detail_ok": 0,
       "detail_fail": 0,
       "kept": 0,
@@ -4318,20 +4231,18 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 62,
-          "excluded": 3,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jindo.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.jindo.go.kr', port=443) at 0x7eebca937920>, 'Connection to eminwon.jindo.go.kr tim"
         }
       ],
-      "ok": true,
-      "requests": 55,
-      "detail_ok": 52,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 62,
-      "excluded": 3
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "전라남도 신안군청",
@@ -4339,20 +4250,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 25,
-          "excluded": 3,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.shinan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.shinan.go.kr', port=443) at 0x7eebca936ba0>, 'Connection to eminwon.shinan.go.kr "
         }
       ],
-      "ok": true,
-      "requests": 26,
-      "detail_ok": 22,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 26,
-      "excluded": 3
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "서울특별시 종로구청",
@@ -4360,20 +4269,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 35,
-          "excluded": 9,
+          "listed": 60,
+          "matched": 24,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 25,
-      "detail_ok": 22,
+      "requests": 14,
+      "detail_ok": 12,
       "detail_fail": 0,
-      "kept": 35,
-      "excluded": 9
+      "kept": 24,
+      "excluded": 8
     },
     {
       "org": "서울특별시 중구청",
@@ -4383,17 +4292,17 @@
           "board": "누리집 게시판",
           "listed": 21,
           "matched": 21,
-          "excluded": 4,
+          "excluded": 5,
           "error": null,
-          "newest": "2026-12-11"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 13,
-      "detail_ok": 11,
+      "requests": 10,
+      "detail_ok": 8,
       "detail_fail": 0,
       "kept": 21,
-      "excluded": 4
+      "excluded": 5
     },
     {
       "org": "서울특별시 용산구청",
@@ -4421,18 +4330,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 30,
+          "matched": 32,
           "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 25,
-      "detail_ok": 22,
+      "requests": 26,
+      "detail_ok": 23,
       "detail_fail": 0,
-      "kept": 31,
+      "kept": 34,
       "excluded": 10
     },
     {
@@ -4441,20 +4350,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 20,
-          "excluded": 10,
+          "listed": 60,
+          "matched": 14,
+          "excluded": 6,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 3
         }
       ],
       "ok": true,
-      "requests": 12,
-      "detail_ok": 9,
+      "requests": 9,
+      "detail_ok": 7,
       "detail_fail": 0,
-      "kept": 21,
-      "excluded": 10
+      "kept": 15,
+      "excluded": 6
     },
     {
       "org": "서울특별시 동대문구청",
@@ -4462,20 +4371,18 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 25,
-          "excluded": 5,
-          "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.ddm.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.ddm.go.kr', port=443) at 0x7a8fd3c95ca0>, 'Connection to eminwon.ddm.go.kr timed out"
         }
       ],
-      "ok": true,
-      "requests": 20,
-      "detail_ok": 17,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 25,
-      "excluded": 5
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "서울특별시 중랑구청",
@@ -4483,20 +4390,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 38,
-          "excluded": 14,
+          "listed": 60,
+          "matched": 19,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 22,
-      "detail_ok": 19,
+      "requests": 13,
+      "detail_ok": 11,
       "detail_fail": 0,
-      "kept": 38,
-      "excluded": 14
+      "kept": 19,
+      "excluded": 3
     },
     {
       "org": "서울특별시 성북구청",
@@ -4504,19 +4411,18 @@
       "boards": [
         {
           "board": "누리집 게시판",
-          "listed": 30,
-          "matched": 28,
-          "excluded": 2,
-          "error": null,
-          "newest": "2026-12-14"
+          "listed": 0,
+          "matched": 0,
+          "excluded": 0,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.sb.go.kr', port=443): Max retries exceeded with url: /www/selectEminwonList.do?key=6483&searchCnd=employment&pageUnit=30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sb.go.kr', port=443) at 0x7a8fd3a37680>, 'Connection to www.sb.go.kr timed "
         }
       ],
-      "ok": true,
-      "requests": 17,
-      "detail_ok": 16,
+      "ok": false,
+      "requests": 2,
+      "detail_ok": 0,
       "detail_fail": 0,
-      "kept": 28,
-      "excluded": 2
+      "kept": 0,
+      "excluded": 0
     },
     {
       "org": "서울특별시 강북구청",
@@ -4524,20 +4430,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 18,
-          "excluded": 5,
+          "listed": 60,
+          "matched": 14,
+          "excluded": 4,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 14,
-      "detail_ok": 11,
+      "requests": 11,
+      "detail_ok": 9,
       "detail_fail": 0,
-      "kept": 18,
-      "excluded": 5
+      "kept": 14,
+      "excluded": 4
     },
     {
       "org": "서울특별시 도봉구청",
@@ -4545,20 +4451,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 22,
-          "excluded": 15,
+          "listed": 60,
+          "matched": 16,
+          "excluded": 11,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 2
         }
       ],
       "ok": true,
-      "requests": 14,
-      "detail_ok": 11,
+      "requests": 5,
+      "detail_ok": 3,
       "detail_fail": 0,
-      "kept": 22,
-      "excluded": 15
+      "kept": 16,
+      "excluded": 11
     },
     {
       "org": "서울특별시 노원구청",
@@ -4566,20 +4472,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 40,
-          "excluded": 11,
+          "listed": 60,
+          "matched": 21,
+          "excluded": 7,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 26,
-      "detail_ok": 19,
+      "requests": 10,
+      "detail_ok": 8,
       "detail_fail": 0,
-      "kept": 40,
-      "excluded": 11
+      "kept": 21,
+      "excluded": 7
     },
     {
       "org": "서울특별시 은평구청",
@@ -4588,18 +4494,18 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 27,
+          "matched": 26,
           "excluded": 10,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 3
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 17,
-      "detail_ok": 14,
+      "requests": 16,
+      "detail_ok": 13,
       "detail_fail": 0,
-      "kept": 27,
+      "kept": 26,
       "excluded": 10
     },
     {
@@ -4608,20 +4514,20 @@
       "boards": [
         {
           "board": "새올 고시공고",
-          "listed": 90,
-          "matched": 43,
-          "excluded": 11,
+          "listed": 60,
+          "matched": 28,
+          "excluded": 7,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 29,
-      "detail_ok": 22,
+      "requests": 14,
+      "detail_ok": 12,
       "detail_fail": 0,
-      "kept": 43,
-      "excluded": 11
+      "kept": 28,
+      "excluded": 7
     },
     {
       "org": "서울특별시 마포구청",
@@ -4629,19 +4535,19 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 29,
+          "listed": 60,
+          "matched": 23,
           "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 28,
-      "detail_ok": 25,
+      "requests": 20,
+      "detail_ok": 18,
       "detail_fail": 0,
-      "kept": 31,
+      "kept": 25,
       "excluded": 3
     },
     {
@@ -4650,18 +4556,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangcheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.yangcheon.go.kr', port=443) at 0x7052b0a4fb00>, 'Connection to eminwon.yangche"
+          "listed": 60,
+          "matched": 8,
+          "excluded": 2,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 3
         }
       ],
-      "ok": false,
-      "requests": 4,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 8,
+      "detail_ok": 6,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 8,
+      "excluded": 2
     },
     {
       "org": "서울특별시 강서구청",
@@ -4671,18 +4579,18 @@
           "board": "새올 채용·일반공고",
           "listed": 90,
           "matched": 23,
-          "excluded": 9,
+          "excluded": 8,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 21,
+      "requests": 20,
       "detail_ok": 17,
       "detail_fail": 0,
       "kept": 23,
-      "excluded": 9
+      "excluded": 8
     },
     {
       "org": "서울특별시 구로구청",
@@ -4692,18 +4600,18 @@
           "board": "새올 채용·일반공고",
           "listed": 90,
           "matched": 26,
-          "excluded": 11,
+          "excluded": 13,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 14,
-      "detail_ok": 11,
+      "requests": 13,
+      "detail_ok": 10,
       "detail_fail": 0,
       "kept": 26,
-      "excluded": 11
+      "excluded": 13
     },
     {
       "org": "서울특별시 금천구청",
@@ -4715,13 +4623,13 @@
           "matched": 36,
           "excluded": 12,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 4
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 19,
-      "detail_ok": 16,
+      "requests": 15,
+      "detail_ok": 12,
       "detail_fail": 0,
       "kept": 36,
       "excluded": 12
@@ -4754,19 +4662,19 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 44,
-          "excluded": 16,
+          "matched": 45,
+          "excluded": 23,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 24,
-      "detail_ok": 21,
+      "requests": 18,
+      "detail_ok": 15,
       "detail_fail": 0,
-      "kept": 44,
-      "excluded": 16
+      "kept": 45,
+      "excluded": 23
     },
     {
       "org": "서울특별시 관악구청",
@@ -4774,20 +4682,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 21,
-          "excluded": 1,
+          "listed": 60,
+          "matched": 19,
+          "excluded": 0,
           "error": null,
-          "newest": "2026-12-14",
-          "recheck": 5
+          "newest": "2026-12-15",
+          "recheck": 4
         }
       ],
       "ok": true,
-      "requests": 23,
-      "detail_ok": 20,
+      "requests": 19,
+      "detail_ok": 17,
       "detail_fail": 0,
-      "kept": 21,
-      "excluded": 1
+      "kept": 19,
+      "excluded": 0
     },
     {
       "org": "서울특별시 서초구청",
@@ -4796,17 +4704,17 @@
         {
           "board": "새올 채용·일반공고",
           "listed": 90,
-          "matched": 35,
+          "matched": 34,
           "excluded": 8,
           "error": null,
-          "newest": "2026-12-14"
+          "newest": "2026-12-15"
         }
       ],
       "ok": true,
-      "requests": 22,
-      "detail_ok": 19,
+      "requests": 17,
+      "detail_ok": 14,
       "detail_fail": 0,
-      "kept": 35,
+      "kept": 34,
       "excluded": 8
     },
     {
@@ -4815,18 +4723,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "SSLError: HTTPSConnectionPool(host='gangnam.eminwon.seoul.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+          "listed": 90,
+          "matched": 18,
+          "excluded": 6,
+          "error": null,
+          "newest": "2026-12-15",
+          "recheck": 5
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 15,
+      "detail_ok": 12,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 18,
+      "excluded": 6
     },
     {
       "org": "서울특별시 송파구청",
@@ -4834,20 +4744,20 @@
       "boards": [
         {
           "board": "새올 채용·일반공고",
-          "listed": 90,
-          "matched": 23,
-          "excluded": 4,
+          "listed": 60,
+          "matched": 11,
+          "excluded": 3,
           "error": null,
-          "newest": "2026-12-14",
+          "newest": "2026-12-15",
           "recheck": 5
         }
       ],
       "ok": true,
-      "requests": 22,
-      "detail_ok": 19,
+      "requests": 10,
+      "detail_ok": 7,
       "detail_fail": 0,
-      "kept": 23,
-      "excluded": 4
+      "kept": 11,
+      "excluded": 3
     },
     {
       "org": "서울특별시 강동구청",
@@ -4855,30 +4765,31 @@
       "boards": [
         {
           "board": "누리집 게시판",
-          "listed": 0,
-          "matched": 0,
-          "excluded": 0,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/notice/02 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gangdong.go.kr', port=443) at 0x7052b07731d0>, 'Connection to www.gangdong.go.kr timed out. (connect timeout=60)"
+          "listed": 10,
+          "matched": 10,
+          "excluded": 2,
+          "error": null,
+          "newest": "2026-12-15"
         }
       ],
-      "ok": false,
-      "requests": 2,
-      "detail_ok": 0,
+      "ok": true,
+      "requests": 5,
+      "detail_ok": 4,
       "detail_fail": 0,
-      "kept": 0,
-      "excluded": 0
+      "kept": 10,
+      "excluded": 2
     }
   ],
   "attach": {
-    "targets": 3582,
-    "reused": 2574,
-    "notices_ok": 3437,
-    "notices_partial": 86,
-    "notices_failed": 37,
-    "notices_skipped": 22,
-    "files_ok": 4314,
-    "files_error": 135,
-    "files_skipped": 448,
-    "requests": 1345
+    "targets": 2610,
+    "reused": 2047,
+    "notices_ok": 2476,
+    "notices_partial": 78,
+    "notices_failed": 35,
+    "notices_skipped": 21,
+    "files_ok": 3153,
+    "files_error": 124,
+    "files_skipped": 330,
+    "requests": 765
   }
 }
