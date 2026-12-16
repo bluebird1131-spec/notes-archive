@@ -1,7 +1,131 @@
 {
- "at": "2026-12-16T15:05:19+09:00",
+ "at": "2026-12-17T06:14:28+09:00",
  "orgs": 231,
  "failed": [
+  {
+   "org": "부산광역시 중구청",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "org": "부산광역시 부산진구청",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "org": "부산광역시 수영구청",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "org": "부산광역시 사상구청",
+   "error": "ConnectionError: HTTPSConnectionPool(host='eminwon.sasang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "충청북도 청주시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cheongju.go.kr', port=443): Max retries exceeded with url: /www/selectEmin"
+  },
+  {
+   "org": "충청북도 충주시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.chungju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "충청북도 제천시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jecheon.chungbuk.kr', port=443): Max retries exceeded with url: /emwp/"
+  },
+  {
+   "org": "충청북도 보은군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.boeun.go.kr', port=443): Max retries exceeded with url: /www/selectBbsNttL"
+  },
+  {
+   "org": "충청북도 옥천군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.oc.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/"
+  },
+  {
+   "org": "충청북도 영동군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yd21.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogah"
+  },
+  {
+   "org": "충청북도 증평군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jp.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/"
+  },
+  {
+   "org": "충청북도 진천군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jincheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/m"
+  },
+  {
+   "org": "충청북도 괴산군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.goesan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mog"
+  },
+  {
+   "org": "충청북도 음성군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.eumseong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/m"
+  },
+  {
+   "org": "충청북도 단양군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.danyang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "충청남도 보령시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.brcn.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogah"
+  },
+  {
+   "org": "충청남도 태안군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.taean.go.kr', port=443): Max retries exceeded with url: /emwp/gov/moga"
+  },
+  {
+   "org": "대구광역시 중구청",
+   "error": "HTTPError: 400 Client Error: Bad Request for url: https://eminwon.jung.daegu.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrA"
+  },
+  {
+   "org": "대구광역시 동구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.dong.daegu.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "대전광역시 유성구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yuseong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "강원특별자치도 태백시청",
+   "error": "HTTPError: 400 Client Error: Bad Request for url: https://eminwon.taebaek.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrA"
+  },
+  {
+   "org": "강원특별자치도 화천군청",
+   "error": "SSLError: HTTPSConnectionPool(host='eminwon.ihc.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/"
+  },
+  {
+   "org": "광주광역시 광산구청",
+   "error": "ConnectionError: HTTPSConnectionPool(host='eminwon.gwangsan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/"
+  },
+  {
+   "org": "경상북도 구미시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gumi.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogah"
+  },
+  {
+   "org": "경상북도 청송군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.cs.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/"
+  },
+  {
+   "org": "경기도 의정부시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.ui4u.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogah"
+  },
+  {
+   "org": "경기도 안양시청",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.anyang.go.kr', port=443): Read timed out. (read timeout=60)"
+  },
+  {
+   "org": "경기도 광주시청",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.gjcity.go.kr', port=443): Read timed out. (read timeout=60)"
+  },
+  {
+   "org": "경기도 양주시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mog"
+  },
+  {
+   "org": "경기도 여주시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeoju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/moga"
+  },
+  {
+   "org": "창원시청",
+   "error": "SSLError: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/"
+  },
   {
    "org": "진주시청",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.jinju.go.kr', port=443): Max retries exceeded with url: /emwp/gov/moga"
@@ -11,12 +135,128 @@
    "error": "SSLError: HTTPSConnectionPool(host='eminwon.sacheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/n"
   },
   {
+   "org": "김해시청",
+   "error": "SSLError: HTTPSConnectionPool(host='eminwon.gimhae.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/nt"
+  },
+  {
+   "org": "밀양시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.miryang.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "양산시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangsan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "의령군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.uiryeong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/m"
+  },
+  {
+   "org": "함양군청",
+   "error": "ConnectionError: HTTPSConnectionPool(host='eminwon.hygn.go.kr', port=443): Max retries exceeded with url: /emwp/gov/moga"
+  },
+  {
+   "org": "인천광역시 제물포구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jemulpo.go.kr', port=443): Max retries exceeded with url: /main/bbs/bbsMsg"
+  },
+  {
+   "org": "인천광역시 영종구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeongjong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/"
+  },
+  {
+   "org": "인천광역시 미추홀구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.michuhol.go.kr', port=443): Max retries exceeded with url: /emwp/gov/m"
+  },
+  {
+   "org": "인천광역시 남동구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.namdong.go.kr', port=443): Max retries exceeded with url: /main/eminwon/em"
+  },
+  {
+   "org": "인천광역시 부평구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.icbp.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogah"
+  },
+  {
+   "org": "인천광역시 계양구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gyeyang.go.kr', port=443): Max retries exceeded with url: /open_content/ma"
+  },
+  {
+   "org": "인천광역시 서해구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.seo.incheon.kr', port=443): Max retries exceeded with url: /emwp/gov/m"
+  },
+  {
+   "org": "인천광역시 검단구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.geomdan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "인천광역시 강화군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ganghwa.go.kr', port=443): Max retries exceeded with url: /main/eminwon/em"
+  },
+  {
+   "org": "인천광역시 옹진군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.ongjin.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mog"
+  },
+  {
+   "org": "전북특별자치도 전주시청",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.jeonju.go.kr', port=443): Read timed out. (read timeout=60)"
+  },
+  {
+   "org": "전북특별자치도 남원시청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.namwon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mog"
+  },
+  {
+   "org": "전북특별자치도 부안군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.buan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogah"
+  },
+  {
    "org": "전라남도 순천시청",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.suncheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/m"
+  },
+  {
+   "org": "전라남도 담양군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.damyang.jeonnam.kr', port=443): Max retries exceeded with url: /emwp/g"
+  },
+  {
+   "org": "전라남도 구례군청",
+   "error": "ConnectionError: HTTPSConnectionPool(host='eminwon.gurye.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mog"
+  },
+  {
+   "org": "전라남도 강진군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.gangjin.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+  },
+  {
+   "org": "전라남도 영광군청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeonggwang.jeonnam.kr', port=443): Max retries exceeded with url: /emw"
+  },
+  {
+   "org": "전라남도 장성군청",
+   "error": "SSLError: HTTPSConnectionPool(host='eminwon.jangseong.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha"
+  },
+  {
+   "org": "서울특별시 용산구청",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "org": "서울특별시 강동구청",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gangdong.go.kr', port=443): Max retries exceeded with url: /web/newportal/"
   }
  ],
  "stale": [],
  "empty": [
+  {
+   "org": "강원특별자치도 속초시청",
+   "board": "새올 채용·일반공고"
+  },
+  {
+   "org": "강원특별자치도 삼척시청",
+   "board": "새올 채용·일반공고"
+  },
+  {
+   "org": "경상북도 청도군청",
+   "board": "새올 채용·일반공고"
+  },
+  {
+   "org": "경상북도 울릉군청",
+   "board": "새올 채용·일반공고"
+  },
   {
    "org": "전북특별자치도 진안군청",
    "board": "새올 채용·일반공고"
