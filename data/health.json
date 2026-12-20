@@ -1,14 +1,14 @@
 {
- "at": "2026-12-20T10:31:54+09:00",
+ "at": "2026-12-21T02:01:39+09:00",
  "orgs": 231,
  "failed": [
   {
    "org": "사천시청",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.sacheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
+   "error": "SSLError: HTTPSConnectionPool(host='eminwon.sacheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/n"
   },
   {
    "org": "서울특별시 영등포구청",
-   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.ydp.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha"
   }
  ],
  "stale": [],
@@ -20,22 +20,6 @@
   {
    "org": "강원특별자치도 삼척시청",
    "board": "새올 채용·일반공고"
-  },
-  {
-   "org": "경상북도 청도군청",
-   "board": "새올 채용·일반공고"
-  },
-  {
-   "org": "경상북도 울릉군청",
-   "board": "새올 채용·일반공고"
-  },
-  {
-   "org": "인천광역시 남동구청",
-   "board": "누리집 게시판"
-  },
-  {
-   "org": "인천광역시 강화군청",
-   "board": "누리집 게시판"
   },
   {
    "org": "전북특별자치도 진안군청",
