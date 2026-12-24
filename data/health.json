@@ -1,11 +1,7 @@
 {
- "at": "2026-12-24T10:32:19+09:00",
+ "at": "2026-12-25T03:15:37+09:00",
  "orgs": 231,
  "failed": [
-  {
-   "org": "강원특별자치도 철원군청",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cwg.go.kr', port=443): Max retries exceeded with url: /www/selectBbsNttLis"
-  },
   {
    "org": "사천시청",
    "error": "SSLError: HTTPSConnectionPool(host='eminwon.sacheon.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/n"
@@ -17,14 +13,18 @@
   {
    "org": "양산시청",
    "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yangsan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mo"
-  },
-  {
-   "org": "전라남도 진도군청",
-   "error": "SSLError: HTTPSConnectionPool(host='eminwon.jindo.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/nti"
   }
  ],
  "stale": [],
  "empty": [
+  {
+   "org": "강원특별자치도 속초시청",
+   "board": "새올 채용·일반공고"
+  },
+  {
+   "org": "강원특별자치도 삼척시청",
+   "board": "새올 채용·일반공고"
+  },
   {
    "org": "경상북도 청도군청",
    "board": "새올 채용·일반공고"
@@ -32,18 +32,6 @@
   {
    "org": "경상북도 울릉군청",
    "board": "새올 채용·일반공고"
-  },
-  {
-   "org": "인천광역시 제물포구청",
-   "board": "누리집 게시판"
-  },
-  {
-   "org": "인천광역시 남동구청",
-   "board": "누리집 게시판"
-  },
-  {
-   "org": "인천광역시 강화군청",
-   "board": "누리집 게시판"
   },
   {
    "org": "전북특별자치도 진안군청",
